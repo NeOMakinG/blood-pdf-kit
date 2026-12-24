@@ -24,7 +24,7 @@ Raw data: [`bench/receipts.json`](bench/receipts.json). Harness: [`bench/android
 | Warm first page | 5.1 ms | 5.2 ms |
 | Page render, 1080 px, median | 4.47 ms | 4.22 ms |
 | Peak PSS, new bitmap per page | 48 MB | 44 MB |
-| Peak PSS, one reused bitmap | 50 MB | 47 MB |
+| Peak PSS, one reused bitmap | 51 MB | 47 MB |
 
 Reading: render speed and memory are at parity. We claim no speed win. Cold start is slightly worse for the platform engine on first page.
 Warm opens are faster on the platform engine.

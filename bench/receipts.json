@@ -287,7 +287,7 @@
    "mode": "alloc_per_page",
    "pss_base_mb": 31,
    "pss_peak_mb": 48,
-   "native_heap_peak_mb": 13
+   "native_heap_peak_mb": 14
   },
   {
    "engine": "platform",
@@ -308,7 +308,7 @@
    "mode": "alloc_per_page",
    "pss_base_mb": 31,
    "pss_peak_mb": 48,
-   "native_heap_peak_mb": 13
+   "native_heap_peak_mb": 14
   },
   {
    "engine": "platform",
@@ -363,21 +363,21 @@
    "engine": "platform",
    "mode": "reuse_bitmap",
    "pss_base_mb": 31,
-   "pss_peak_mb": 50,
+   "pss_peak_mb": 51,
    "native_heap_peak_mb": 15
   },
   {
    "engine": "platform",
    "mode": "reuse_bitmap",
    "pss_base_mb": 31,
-   "pss_peak_mb": 50,
+   "pss_peak_mb": 51,
    "native_heap_peak_mb": 15
   },
   {
    "engine": "platform",
    "mode": "reuse_bitmap",
    "pss_base_mb": 31,
-   "pss_peak_mb": 50,
+   "pss_peak_mb": 51,
    "native_heap_peak_mb": 15
   },
   {
@@ -390,13 +390,6 @@
   {
    "engine": "pdfium",
    "mode": "alloc_per_page",
-   "pss_base_mb": 31,
-   "pss_peak_mb": 44,
-   "native_heap_peak_mb": 13
-  },
-  {
-   "engine": "pdfium",
-   "mode": "alloc_per_page",
    "pss_base_mb": 32,
    "pss_peak_mb": 44,
    "native_heap_peak_mb": 13
@@ -404,14 +397,7 @@
   {
    "engine": "pdfium",
    "mode": "alloc_per_page",
-   "pss_base_mb": 31,
-   "pss_peak_mb": 44,
-   "native_heap_peak_mb": 13
-  },
-  {
-   "engine": "pdfium",
-   "mode": "alloc_per_page",
-   "pss_base_mb": 31,
+   "pss_base_mb": 32,
    "pss_peak_mb": 44,
    "native_heap_peak_mb": 13
   },
@@ -442,6 +428,34 @@
    "pss_base_mb": 32,
    "pss_peak_mb": 44,
    "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
   },
   {
    "engine": "pdfium",
@@ -454,27 +468,6 @@
    "engine": "pdfium",
    "mode": "reuse_bitmap",
    "pss_base_mb": 32,
-   "pss_peak_mb": 47,
-   "native_heap_peak_mb": 14
-  },
-  {
-   "engine": "pdfium",
-   "mode": "reuse_bitmap",
-   "pss_base_mb": 31,
-   "pss_peak_mb": 46,
-   "native_heap_peak_mb": 14
-  },
-  {
-   "engine": "pdfium",
-   "mode": "reuse_bitmap",
-   "pss_base_mb": 31,
-   "pss_peak_mb": 47,
-   "native_heap_peak_mb": 14
-  },
-  {
-   "engine": "pdfium",
-   "mode": "reuse_bitmap",
-   "pss_base_mb": 31,
    "pss_peak_mb": 46,
    "native_heap_peak_mb": 14
   },
@@ -488,6 +481,13 @@
   {
    "engine": "pdfium",
    "mode": "reuse_bitmap",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
    "pss_base_mb": 31,
    "pss_peak_mb": 47,
    "native_heap_peak_mb": 14
@@ -503,7 +503,7 @@
    "engine": "pdfium",
    "mode": "reuse_bitmap",
    "pss_base_mb": 32,
-   "pss_peak_mb": 47,
+   "pss_peak_mb": 46,
    "native_heap_peak_mb": 14
   }
  ],

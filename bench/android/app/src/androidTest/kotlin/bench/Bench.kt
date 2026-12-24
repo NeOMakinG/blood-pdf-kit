@@ -77,9 +77,9 @@ class Bench {
         val width = 1080
         val base = pss(); var peakPss = base; var peakNative = 0L
         Engine(ctx, path.path).use { e ->
-            val bmp = Bitmap.createBitmap(width, Math.round(width * 792f / 612f), Bitmap.Config.ARGB_8888)
+            val bmp = if (reuse) Bitmap.createBitmap(width, Math.round(width * 792f / 612f), Bitmap.Config.ARGB_8888) else null
             for (i in 0 until 60) {
-                val live = if (reuse) { e.renderInto(i % e.pageCount, bmp); null } else e.render(i % e.pageCount, width)
+                val live = if (reuse) { e.renderInto(i % e.pageCount, bmp!!); null } else e.render(i % e.pageCount, width)
                 peakPss = maxOf(peakPss, pss()); peakNative = maxOf(peakNative, breakdown().getLong("summary.native-heap"))  // sampled while the bitmap is live
                 live?.recycle()
             }

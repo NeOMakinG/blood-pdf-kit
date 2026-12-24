@@ -1,0 +1,4 @@
+module CPdfk {
+    header "pdfk.h"
+    export *
+}

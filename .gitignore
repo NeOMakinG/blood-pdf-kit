@@ -8,3 +8,5 @@ local.properties
 .gradle/
 android/build/
 bench/android/build/
+android/lib/src/main/jniLibs/
+build/

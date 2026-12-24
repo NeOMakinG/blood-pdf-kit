@@ -6,10 +6,11 @@ android {
     namespace = "dev.bloodkit.pdf"
     compileSdk = 35
     defaultConfig {
-        minSdk = 26
+        minSdk = 28
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+    sourceSets { getByName("androidTest").assets.srcDir("src/androidTest/assets") }
     kotlinOptions { jvmTarget = "17" }
 }
 dependencies {

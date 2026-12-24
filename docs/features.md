@@ -5,7 +5,7 @@
 "Core" means the Blood core (`pkg/pdf`), which is pure code and works on every OS version the app supports.
 "Platform" means the OS engine.
 
-| Feature | Source | iOS (PDFKit) | Android 8-14 (API 26-34) | Android 15+ (API 35+) |
+| Feature | Source | iOS (PDFKit) | Android 9-14 (API 28-34) | Android 15+ (API 35+) |
 |---|---|---|---|---|
 | Open, page count, page size | platform | iOS 15+ | yes | yes |
 | Render page to PNG/JPEG | platform | yes | yes | yes |

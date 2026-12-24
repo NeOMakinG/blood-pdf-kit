@@ -5,7 +5,7 @@ No PDFium is bundled.
 
 - **iOS:** PDFKit and CoreGraphics.
 - **Android:** the platform `PdfRenderer` (text, search, forms and passwords on Android 15+).
-- **Blood core (`core/`):** page count, split/extract, merge and raw text on `pkg/pdf`, exposed as a C ABI (`pdfk_*`). It works the same on both platforms.
+- **Blood core (`core/`):** page count, split/extract, merge and raw text on `pkg/pdf`, exposed as a C ABI (`pdfk_*`). It behaves the same on both platforms; raw text is not usable on most real documents and split/merge fail on about 16% of a stress corpus (see the gate report).
 
 Status: **paused.** A value gate on the Blood core (see [docs/gate/value-gate.md](docs/gate/value-gate.md)) found it about 3x faster than pdf-lib on Node on large files (like-for-like, one machine) but less reliable (84% vs 98% of a 254-file corpus) and not better on memory. The React Native package is not ready and no release is planned until that is resolved. Merge and split already exist elsewhere: react-native-pdf-jsi (native, PDFium) and pdf-lib / @cantoo/pdf-lib (pure JS, more reliable on our corpus), and iOS PDFKit does it for free. The 'Why' table below compares only with react-native-pdf; see docs/features.md for the wider field. The native engines, the Blood core and the C ABI are built and tested.
 The React Native surface is not published yet: it depends on [blood-react-native](https://github.com/NeOMakinG/blood-react-native), which has not shipped packaging.

@@ -15,8 +15,8 @@
 | Form-field reading | platform | yes | no | yes |
 | Metadata, outline | platform | yes | not yet | not yet |
 | Rotate pages | platform | yes | not yet | not yet |
-| Page count, split/extract pages, merge | core | via C ABI | via C ABI | via C ABI |
-| Raw ASCII text (no OS engine) | core | via C ABI | via C ABI | via C ABI |
+| Page count, split/extract pages, merge | core | via C ABI (about 84% of a 254-file stress corpus; pdf-lib 98%) | same | same |
+| Raw ASCII text (no OS engine) | core | not usable on most real fonts | same | same |
 
 Core limits: no encrypted files (`E_UNSUPPORTED` / -12), simple fonts only for text. See `pkg/pdf` limits.
 Android 12-14 with SDK extension 13 could use `PdfRendererPreV`. The adapter exists behind `PdfEngine.experimentalPreV`

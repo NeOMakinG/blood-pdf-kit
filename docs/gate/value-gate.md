@@ -6,7 +6,7 @@ AND a corpus success rate no worse than pdf-lib's. Borderline results are report
 
 **Result: the gate is not met. Correctness fails, memory does not pass, text is not usable, and the speed half passes only narrowly once timing is made like-for-like.**
 
-Corrections after an independent review (kept here on purpose): (a) the first draft compared Blood's call-only timer with pdf-lib timers that include file I/O; the table now also shows whole-process wall time, which is the like-for-like number;
+Corrections after an independent review (kept here on purpose): (a) the first draft compared Blood's call-only timer with pdf-lib timers that include file I/O; the like-for-like ratio is now given (about 3x);
 (b) 25 of Blood's 40 failures are one parser quirk, disclosed in section 4; (c) form and outline rows mean "file processed", not "structure preserved" (every tool drops /AcroForm and /Outlines when extracting pages).
 
 ## 1. Who else does this (npm search, 2026-12-24)
@@ -55,7 +55,7 @@ Whole-process wall time (below) includes process start and I/O for every tool an
 Whole-process wall time on the 69 MB file (median of 7): extract Blood 22.5 ms, PDFium 55.8, pdf-lib/Node 142, PDFKit 268, pdf-lib/Hermes 5901; merge Blood 69.9, PDFium 97.6, pdf-lib/Node 290, PDFKit 932, pdf-lib/Hermes 12294.
 
 Reading:
-- **Speed: passes narrowly.** End-to-end on the M4, Blood is 6.3x faster than pdf-lib on Node for extract and 4.1x for merge (the inner-call ratios of 12x and 10x overstate it because of the I/O accounting). Against pdf-lib on Hermes it is about 260x/175x end to end (Hermes also pays to embed the input). Against PDFium it is 2.5x (extract) and 1.4x (merge) end to end.
+- **Speed: borderline.** Like-for-like on the M4 (Node's in-process time including file I/O, versus Blood's whole process including launch and I/O): 68.5 ms / 22.5 ms = 3.0x for extract and 215 / 69.9 = 3.1x for merge. The inner-call-only ratios (12x, 10x) overstate it, and whole-process wall for Node (142/290 ms) is unfair to JS because it includes Node start-up that an app does not pay. Against pdf-lib on Hermes the inner times differ by about 80x (446 vs 5.7 ms) and 80x (1706 vs 21 ms), with I/O excluded on both sides. Against PDFium, whole process, 2.5x (extract) and 1.4x (merge).
   An independent re-run by a reviewer on a loaded Linux x86 host, with matched accounting, saw only about 1.4-1.5x over pdf-lib/Node, so the margin is hardware dependent and the 3x bar is not robust.
 - **Peak memory: fails.** Extract is 141 MB vs 180 MB for pdf-lib/Node (1.3x less) and 93 MB for PDFium. Merge is 554 MB, which is **more** than pdf-lib/Node (355 MB) and 2.4x PDFium (232 MB). There is no 3x memory advantage.
 - PDFKit on iOS does the same job for free: 11x (extract) and 13x (merge) slower end to end on the large file, with less memory on merge (233 vs 554 MB) and similar on extract (114 vs 141 MB).
@@ -105,7 +105,7 @@ It would also not give Android below 15 a useful text path.
 
 | Criterion | Required | Measured | Result |
 |---|---|---|---|
-| Speed vs best JS on large files | >= 3x faster, or | end to end 6.3x extract, 4.1x merge vs pdf-lib on Node on the M4 (inner call 12x/10x; 1.4-1.5x on a reviewer's loaded x86 host) | pass, narrowly and hardware dependent |
+| Speed vs best JS on large files | >= 3x faster, or | like-for-like 3.0x extract, 3.1x merge vs pdf-lib on Node on the M4 (inner call only: 12x/10x; 1.4-1.5x on a reviewer's loaded x86 host); about 80x vs pdf-lib on Hermes | borderline: right at the bar, hardware dependent |
 | Peak memory vs best JS on large files | >= 3x less, or | 1.3x less (extract), 1.6x more (merge) | fail |
 | Corpus success rate | no worse than pdf-lib | 84.3% vs 98.4% as shipped (93.4% vs 98.3% excluding a 25-file parser quirk) | **fail** |
 | Text useful for search/LLM | good enough, else drop | 23% of Latin files >= 90% recall, 0% otherwise | drop |

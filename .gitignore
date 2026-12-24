@@ -4,3 +4,7 @@ tests/fixtures/
 node_modules/
 build/
 .blood/
+local.properties
+.gradle/
+android/build/
+bench/android/build/

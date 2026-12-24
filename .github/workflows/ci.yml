@@ -24,6 +24,9 @@ jobs:
         run: blood pkg lock && blood test
       - name: C ABI test
         run: scripts/test_abi.sh
+      - name: TypeScript contract typecheck
+        working-directory: ts
+        run: npm install --no-audit --no-fund && npx tsc --noEmit -p .
   ios:
     runs-on: macos-15
     steps:

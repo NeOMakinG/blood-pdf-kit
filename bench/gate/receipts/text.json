@@ -1,0 +1,1503 @@
+[
+{
+"file": "tracemonkey.pdf",
+"kind": "latin",
+"words": 14060,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.977
+},
+{
+"file": "annotation-ink-without-appearance.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug1175962.pdf",
+"kind": "other-nonlatin",
+"words": 9,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "js-colors.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "annotation-squiggly.pdf",
+"kind": "latin",
+"words": 6,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "text_layer_kerning.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "paragraph_and_link.pdf",
+"kind": "latin",
+"words": 14,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.929
+},
+{
+"file": "highlights.pdf",
+"kind": "latin",
+"words": 14060,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.977
+},
+{
+"file": "issue15594_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "german-umlaut-r.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "cid_cff.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "type3_space_gap.pdf",
+"kind": "latin",
+"words": 24,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.167
+},
+{
+"file": "annotation-line-without-appearance.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1978317.pdf",
+"kind": "latin",
+"words": 59,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.0
+},
+{
+"file": "issue9017_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue5044.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue6132.pdf",
+"kind": "latin",
+"words": 438,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.995
+},
+{
+"file": "issue4304.pdf",
+"kind": "latin",
+"words": 7,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue7426.pdf",
+"kind": "other-nonlatin",
+"words": 76,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "perf_shadings_axial_radial.pdf",
+"kind": "latin",
+"words": 18,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bug1671312_ArialNarrow.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue7200.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue14165.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "openoffice.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "tiling_patterns_variations.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-symbol-texttopright.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue10665_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "perf_shadings_colorspaces.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue14130.pdf",
+"kind": "latin",
+"words": 55,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bitmap-refine-tpgron.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "font_ascent_descent.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "perf_codecs_ccitt.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue5540.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1671312_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "annotation-square-circle-without-appearance.pdf",
+"kind": "latin",
+"words": 8,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue15096.pdf",
+"kind": "latin",
+"words": 16,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "mesh_shading_empty.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue8097_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug886717.pdf",
+"kind": "latin",
+"words": 224,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bitmap-stripe-single.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue4550.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue17671.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue11768_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "doc_1_3_pages.pdf",
+"kind": "latin",
+"words": 12,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue10388_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue16287.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue13447.pdf",
+"kind": "latin",
+"words": 566,
+"blood_ok": true,
+"blood_recall": 0.982,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bitmap-halftone-skip-grid-template2.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue6108.pdf",
+"kind": "latin",
+"words": 11,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "perf_images_scan_gray.pdf",
+"kind": "latin",
+"words": 932,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bug1851498.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue12705.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue16221.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue5701.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue19120.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bitmap-stripe.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "ArabicCIDTrueType.pdf",
+"kind": "rtl",
+"words": 12,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.0
+},
+{
+"file": "issue6204.pdf",
+"kind": "latin",
+"words": 16,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue17871_top_right.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "text_clip_cff_cid.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "tex_glyph_names.pdf",
+"kind": "latin",
+"words": 145,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.993
+},
+{
+"file": "bug1782564.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue20225.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "type3_glyph_error.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue15690.pdf",
+"kind": "other-nonlatin",
+"words": 20,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "axial_shading_many_inputs.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "file_pdfjs_form.pdf",
+"kind": "latin",
+"words": 11,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue18117.pdf",
+"kind": "latin",
+"words": 10,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.7
+},
+{
+"file": "issue4909.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug894572.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue11045.pdf",
+"kind": "latin",
+"words": 19,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.947
+},
+{
+"file": "perf_text_truetype.pdf",
+"kind": "latin",
+"words": 1552,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "annotation-line-without-appearance-empty-Rect.pdf",
+"kind": "latin",
+"words": 5,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue14267.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue22462.pdf",
+"kind": "cjk",
+"words": 10,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue19848.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug2099432_w.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bitmap-halftone-skip-grid-template1.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "marked_content_letter_spacing.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue8565.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "perf_images_flate_predictor.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-symbol-symhuffcustom-texthuffcustom.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue3566.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue5070.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1186827.pdf",
+"kind": "latin",
+"words": 8,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "gradientfill.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue7855.pdf",
+"kind": "latin",
+"words": 5,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue14953.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "annotation-text-widget.pdf",
+"kind": "latin",
+"words": 24,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bug1922766.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue13003.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue14881.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "decodeACSuccessive.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug878026.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug1934157.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "franz.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-template3-customat.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1146106.pdf",
+"kind": "latin",
+"words": 17,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.941
+},
+{
+"file": "issue20319_1.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "GHOSTSCRIPT-698804-1-fuzzed.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue14755.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug1743245.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue19360.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue17679_2.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "IdentityToUnicodeMap_charCodeOf.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "rotated_ink.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue13107_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue11549_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue12120_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "vertical-text-selection.pdf",
+"kind": "latin",
+"words": 16,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.375
+},
+{
+"file": "bitmap-symbol-symbolrefine-textrefine.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "perf_images_repeated.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-stripe-initially-unknown-height.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "knockout_nested_group_alpha.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue12810.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "SimFang-variant.pdf",
+"kind": "latin",
+"words": 11,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.091
+},
+{
+"file": "issue11124.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue19176.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "pr20043.pdf",
+"kind": "latin",
+"words": 11,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue7406.pdf",
+"kind": "latin",
+"words": 13,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue14627.pdf",
+"kind": "latin",
+"words": 21,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "perf_text_cff_embedded_variants.pdf",
+"kind": "latin",
+"words": 1525,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.996
+},
+{
+"file": "bug1997343.pdf",
+"kind": "other-nonlatin",
+"words": 456,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.989
+},
+{
+"file": "bug1552113.pdf",
+"kind": "latin",
+"words": 11,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bitmap-composite-or-xor-replace-halftone.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue7580.pdf",
+"kind": "latin",
+"words": 6,
+"blood_ok": true,
+"blood_recall": 0.667,
+"pdftotext_recall": 1.0
+},
+{
+"file": "jpx_smaskindata.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue5808.pdf",
+"kind": "latin",
+"words": 9,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "pdkids.pdf",
+"kind": "latin",
+"words": 26176,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "perf_structure_shared_resources.pdf",
+"kind": "latin",
+"words": 4721,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue5567.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "type3_d0_alpha.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1937438_mml_from_latex.pdf",
+"kind": "latin",
+"words": 34,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.882
+},
+{
+"file": "rotated.pdf",
+"kind": "latin",
+"words": 12,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue15789.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-halftone-grid.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "perf_images_masks.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "cff_bluescale_small_zones.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "tiling-pattern-fold-order.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue14618.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue7115.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue9252.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue13147.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue10572.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "file_pdfjs_test.pdf",
+"kind": "latin",
+"words": 1604,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.999
+},
+{
+"file": "issue4706.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue22486.pdf",
+"kind": "latin",
+"words": 16,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue19695.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "devicen-none-zero-domain.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue7020.pdf",
+"kind": "latin",
+"words": 27,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "empty.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "perf_codecs_jpeg_gray_progressive.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue17492.pdf",
+"kind": "latin",
+"words": 48,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bitmap-symbol-refine.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "noembed-identity.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "freeculture.pdf",
+"kind": "latin",
+"words": 129649,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.974
+},
+{
+"file": "knockout_smask.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue8125.pdf",
+"kind": "latin",
+"words": 9,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue269_1.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue845r.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue20453.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "highlight_popup.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue20930.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue8092.pdf",
+"kind": "latin",
+"words": 10,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "colorspace_atan.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue14415.pdf",
+"kind": "latin",
+"words": 59,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 0.966
+},
+{
+"file": "issue7507.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "Test-plusminus.pdf",
+"kind": "latin",
+"words": 40,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue3025.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "knockout_nested.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "helloworld-bad.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1802506.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue10900.pdf",
+"kind": "latin",
+"words": 48,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bug1392647.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue9243.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug859204.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1724918.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue11718_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "comments.pdf",
+"kind": "latin",
+"words": 14060,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.977
+},
+{
+"file": "bitmap-halftone-10bpp-mmr.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "function_based_shading.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-symbol-symhuffuncompressed-texthuff.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue3694_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1989304.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue215.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "images.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue15092.pdf",
+"kind": "latin",
+"words": 12,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue11578_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bitmap-symbol-textrefine-negative-delta-width.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bitmap-symbol-texthuffrefineB15.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue5946.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue18911.pdf",
+"kind": "latin",
+"words": 14060,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.977
+},
+{
+"file": "actual.pdf",
+"kind": "latin",
+"words": 5,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue2833.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue9278.pdf",
+"kind": "latin",
+"words": 8,
+"blood_ok": true,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue8088.pdf",
+"kind": "latin",
+"words": 12,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "blendmode.pdf",
+"kind": "latin",
+"words": 25,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "sci-notation.pdf",
+"kind": "latin",
+"words": 5,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "find_all.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue3207r.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "annotation-square-circle.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bitmap-template3-tpgdon.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue11131_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "90ms_rksj_h_sample.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue1249.pdf",
+"kind": "latin",
+"words": 17,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue3438.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug2026037.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "perf_paths_curves.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue14462_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue20504_skia.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug1019475_1.pdf",
+"kind": "latin",
+"words": 263,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 0.992
+},
+{
+"file": "issue11651.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "PDFJS-9279-reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue5954.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "annotation-link-text-popup.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bitmap-template1-customat.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue18768_narrow_space_font.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue10339_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug898853.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue11656.pdf",
+"kind": "rtl",
+"words": 27,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue18536.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-symbol-texthuffrefinecustom.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "annotation-fileattachment.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue14999_reduced.pdf",
+"kind": "latin",
+"words": 9,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue21878.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "annotation-stamp.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue10301.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "asciihexdecode.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue8795_reduced.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bigboundingbox.pdf",
+"kind": "latin",
+"words": 173,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue5334.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "perf_transparency_groups.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue14847.pdf",
+"kind": "latin",
+"words": 45,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bitmap-trailing-7fff-stripped.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "pattern_text_rotated_fallback_glyphs.pdf",
+"kind": "latin",
+"words": 19,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue18768_type3.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug1108301.pdf",
+"kind": "latin",
+"words": 12,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue17998.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue5202.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "bug847420.pdf",
+"kind": "latin",
+"words": 5,
+"blood_ok": true,
+"blood_recall": 1.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "bitmap-refine-lossless.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "resetform_parent.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue18894.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bug1028735.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue22011.pdf",
+"kind": "latin",
+"words": 516,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue17848.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-symbol-textbottomrighttranspose.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+},
+{
+"file": "issue13269.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue16473.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue18956.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "issue21126.pdf",
+"kind": "latin",
+"words": 12,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "issue5377.pdf",
+"kind": "latin",
+"words": 6,
+"blood_ok": false,
+"blood_recall": 0.0,
+"pdftotext_recall": 1.0
+},
+{
+"file": "colorspace_cos.pdf",
+"kind": "no-ref-text",
+"blood_ok": true
+},
+{
+"file": "bitmap-symbol-big-segmentid.pdf",
+"kind": "no-ref-text",
+"blood_ok": false
+}
+]

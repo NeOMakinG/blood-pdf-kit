@@ -1,6 +1,6 @@
 # ADR 0001: Scope and differentiation
 
-Status: accepted
+Status: superseded by docs/gate/value-gate.md (2026-12-24): its claim that no package offers these features was wrong, and the Blood core did not pass the value gate
 
 ## Context (step 0 spike, npm and GitHub data, 2026-12-24)
 

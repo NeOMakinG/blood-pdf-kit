@@ -1,0 +1,2711 @@
+[
+{
+"round": 0,
+"file": "small-5p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.102 0.102 0.102 33503",
+"wall_ms": 11.1,
+"ms": 0.102,
+"rss_mb": 2.179072
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 24.248 26352",
+"wall_ms": 29.7,
+"ms": 24.248,
+"rss_mb": 22.298624
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 61.966 33324 71483392",
+"wall_ms": 132.0,
+"ms": 61.966,
+"rss_mb": 71.974912
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[4],\"size\":33324}",
+"wall_ms": 134.1,
+"ms": 4,
+"rss_mb": 57.622528
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[2],\"size\":33711}",
+"wall_ms": 195.3,
+"ms": 2,
+"rss_mb": 75.399168
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.077 0.077 0.077 110950",
+"wall_ms": 3.9,
+"ms": 0.077,
+"rss_mb": 2.490368
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 30.391 67886",
+"wall_ms": 36.0,
+"ms": 30.391,
+"rss_mb": 22.593536
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 9.251 109586 72482816",
+"wall_ms": 79.9,
+"ms": 9.251,
+"rss_mb": 72.941568
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[6],\"size\":109586}",
+"wall_ms": 135.8,
+"ms": 6,
+"rss_mb": 58.179584
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[5],\"size\":110869}",
+"wall_ms": 200.5,
+"ms": 5,
+"rss_mb": 75.431936
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.165 0.165 0.165 553414",
+"wall_ms": 4.0,
+"ms": 0.165,
+"rss_mb": 4.538368
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 64.034 242366",
+"wall_ms": 69.4,
+"ms": 64.034,
+"rss_mb": 23.298048
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 20.234 545893 75825152",
+"wall_ms": 91.1,
+"ms": 20.234,
+"rss_mb": 76.169216
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[24],\"size\":545893}",
+"wall_ms": 229.3,
+"ms": 24,
+"rss_mb": 69.926912
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[22],\"size\":552143}",
+"wall_ms": 295.3,
+"ms": 22,
+"rss_mb": 87.588864
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.706 0.706 0.706 2214002",
+"wall_ms": 4.8,
+"ms": 0.706,
+"rss_mb": 12.402688
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 195.120 941586",
+"wall_ms": 200.6,
+"ms": 195.12,
+"rss_mb": 26.034176
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 43.674 2182302 80101376",
+"wall_ms": 114.3,
+"ms": 43.674,
+"rss_mb": 80.36352
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[73],\"size\":2182302}",
+"wall_ms": 353.7,
+"ms": 73,
+"rss_mb": 74.285056
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[67],\"size\":2207935}",
+"wall_ms": 412.4,
+"ms": 67,
+"rss_mb": 91.111424
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "extract",
+"tool": "blood",
+"out": "ok 5.737 5.737 5.737 34424833",
+"wall_ms": 21.4,
+"ms": 5.737,
+"rss_mb": 141.262848
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 244.089 34440600",
+"wall_ms": 250.6,
+"ms": 244.089,
+"rss_mb": 114.130944
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 67.496 34412934 179519488",
+"wall_ms": 138.4,
+"ms": 67.496,
+"rss_mb": 179.847168
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[441],\"size\":34412934}",
+"wall_ms": 5824.9,
+"ms": 441,
+"rss_mb": 703.20128
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[444],\"size\":34421982}",
+"wall_ms": 5911.8,
+"ms": 444,
+"rss_mb": 720.060416
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "merge",
+"tool": "blood",
+"out": "ok 22.191 22.191 22.191 137696494",
+"wall_ms": 72.1,
+"ms": 22.191,
+"rss_mb": 554.418176
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 922.632 68935371",
+"wall_ms": 931.0,
+"ms": 922.632,
+"rss_mb": 232.931328
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 213.266 137647456 354746368",
+"wall_ms": 285.3,
+"ms": 213.266,
+"rss_mb": 355.024896
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[1718],\"size\":137647456}",
+"wall_ms": 12300.4,
+"ms": 1718,
+"rss_mb": 949.649408
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[1703],\"size\":137684315}",
+"wall_ms": 12309.3,
+"ms": 1703,
+"rss_mb": 882.638848
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 136.4,
+"rss_mb": 56.623104
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 141.4,
+"rss_mb": 63.995904
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 1005.9,
+"rss_mb": 699.121664
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 1.087 1.087 1.087 33503",
+"wall_ms": 5.9,
+"ms": 1.087,
+"rss_mb": 2.179072
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 23.263 26352",
+"wall_ms": 29.1,
+"ms": 23.263,
+"rss_mb": 22.298624
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 6.435 33324 72466432",
+"wall_ms": 207.3,
+"ms": 6.435,
+"rss_mb": 72.925184
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[4],\"size\":33324}",
+"wall_ms": 137.1,
+"ms": 4,
+"rss_mb": 57.540608
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[2],\"size\":33712}",
+"wall_ms": 201.8,
+"ms": 2,
+"rss_mb": 76.054528
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.076 0.076 0.076 110950",
+"wall_ms": 3.9,
+"ms": 0.076,
+"rss_mb": 2.473984
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 28.742 67886",
+"wall_ms": 34.0,
+"ms": 28.742,
+"rss_mb": 22.626304
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 9.625 109586 73121792",
+"wall_ms": 79.9,
+"ms": 9.625,
+"rss_mb": 73.56416
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[6],\"size\":109586}",
+"wall_ms": 145.9,
+"ms": 6,
+"rss_mb": 58.261504
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[5],\"size\":110870}",
+"wall_ms": 203.6,
+"ms": 5,
+"rss_mb": 77.0048
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.179 0.179 0.179 553414",
+"wall_ms": 5.4,
+"ms": 0.179,
+"rss_mb": 4.538368
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 66.008 242366",
+"wall_ms": 71.4,
+"ms": 66.008,
+"rss_mb": 23.232512
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 20.152 545893 74612736",
+"wall_ms": 91.0,
+"ms": 20.152,
+"rss_mb": 74.940416
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[25],\"size\":545893}",
+"wall_ms": 236.1,
+"ms": 25,
+"rss_mb": 70.172672
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[23],\"size\":552142}",
+"wall_ms": 301.3,
+"ms": 23,
+"rss_mb": 86.212608
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.701 0.701 0.701 2214002",
+"wall_ms": 4.8,
+"ms": 0.701,
+"rss_mb": 12.419072
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 195.425 941586",
+"wall_ms": 200.9,
+"ms": 195.425,
+"rss_mb": 26.001408
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 45.615 2182300 80297984",
+"wall_ms": 116.5,
+"ms": 45.615,
+"rss_mb": 80.560128
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[73],\"size\":2182300}",
+"wall_ms": 364.5,
+"ms": 73,
+"rss_mb": 80.510976
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[68],\"size\":2207935}",
+"wall_ms": 424.2,
+"ms": 68,
+"rss_mb": 96.862208
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "extract",
+"tool": "blood",
+"out": "ok 5.893 5.893 5.893 34424833",
+"wall_ms": 38.7,
+"ms": 5.893,
+"rss_mb": 141.262848
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 247.771 34440600",
+"wall_ms": 254.2,
+"ms": 247.771,
+"rss_mb": 114.130944
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 67.340 34412934 178798592",
+"wall_ms": 139.0,
+"ms": 67.34,
+"rss_mb": 179.142656
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[446],\"size\":34412934}",
+"wall_ms": 5942.4,
+"ms": 446,
+"rss_mb": 703.381504
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[441],\"size\":34421982}",
+"wall_ms": 5946.4,
+"ms": 441,
+"rss_mb": 720.32256
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "merge",
+"tool": "blood",
+"out": "ok 24.591 24.591 24.591 137696494",
+"wall_ms": 76.7,
+"ms": 24.591,
+"rss_mb": 554.43456
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 922.702 68935371",
+"wall_ms": 931.8,
+"ms": 922.702,
+"rss_mb": 232.947712
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 214.637 137647456 354926592",
+"wall_ms": 287.5,
+"ms": 214.637,
+"rss_mb": 355.20512
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[1704],\"size\":137647456}",
+"wall_ms": 12293.9,
+"ms": 1704,
+"rss_mb": 946.896896
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[1705],\"size\":137684315}",
+"wall_ms": 12368.9,
+"ms": 1705,
+"rss_mb": 889.81504
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 134.4,
+"rss_mb": 55.7056
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 145.4,
+"rss_mb": 64.14336
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 1009.2,
+"rss_mb": 761.93792
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.069 0.069 0.069 33503",
+"wall_ms": 4.6,
+"ms": 0.069,
+"rss_mb": 2.179072
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 23.532 26352",
+"wall_ms": 29.3,
+"ms": 23.532,
+"rss_mb": 22.298624
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 6.808 33324 71237632",
+"wall_ms": 79.7,
+"ms": 6.808,
+"rss_mb": 71.696384
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[3],\"size\":33324}",
+"wall_ms": 138.6,
+"ms": 3,
+"rss_mb": 58.130432
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[3],\"size\":33711}",
+"wall_ms": 202.4,
+"ms": 3,
+"rss_mb": 75.399168
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.102 0.102 0.102 110950",
+"wall_ms": 4.0,
+"ms": 0.102,
+"rss_mb": 2.473984
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 29.074 67886",
+"wall_ms": 34.4,
+"ms": 29.074,
+"rss_mb": 22.642688
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 9.519 109586 71811072",
+"wall_ms": 82.5,
+"ms": 9.519,
+"rss_mb": 73.383936
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[6],\"size\":109586}",
+"wall_ms": 141.4,
+"ms": 6,
+"rss_mb": 56.705024
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[4],\"size\":110871}",
+"wall_ms": 206.3,
+"ms": 4,
+"rss_mb": 76.562432
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.169 0.169 0.169 553414",
+"wall_ms": 5.4,
+"ms": 0.169,
+"rss_mb": 4.538368
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 63.879 242366",
+"wall_ms": 69.2,
+"ms": 63.879,
+"rss_mb": 23.216128
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 22.108 545893 76185600",
+"wall_ms": 92.3,
+"ms": 22.108,
+"rss_mb": 76.51328
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[25],\"size\":545893}",
+"wall_ms": 240.5,
+"ms": 25,
+"rss_mb": 70.483968
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[22],\"size\":552142}",
+"wall_ms": 301.6,
+"ms": 22,
+"rss_mb": 87.392256
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.709 0.709 0.709 2214002",
+"wall_ms": 4.7,
+"ms": 0.709,
+"rss_mb": 12.419072
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 193.869 941586",
+"wall_ms": 199.5,
+"ms": 193.869,
+"rss_mb": 26.034176
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 44.831 2182300 79020032",
+"wall_ms": 115.5,
+"ms": 44.831,
+"rss_mb": 79.249408
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[74],\"size\":2182300}",
+"wall_ms": 366.3,
+"ms": 74,
+"rss_mb": 77.0048
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[71],\"size\":2207935}",
+"wall_ms": 424.4,
+"ms": 71,
+"rss_mb": 88.768512
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "extract",
+"tool": "blood",
+"out": "ok 5.717 5.717 5.717 34424833",
+"wall_ms": 22.5,
+"ms": 5.717,
+"rss_mb": 141.262848
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 260.942 34440600",
+"wall_ms": 268.1,
+"ms": 260.942,
+"rss_mb": 114.11456
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 68.469 34412934 178946048",
+"wall_ms": 142.1,
+"ms": 68.469,
+"rss_mb": 179.306496
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[443],\"size\":34412934}",
+"wall_ms": 5904.6,
+"ms": 443,
+"rss_mb": 698.53184
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[439],\"size\":34421982}",
+"wall_ms": 5854.9,
+"ms": 439,
+"rss_mb": 728.727552
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "merge",
+"tool": "blood",
+"out": "ok 18.342 18.342 18.342 137696494",
+"wall_ms": 66.5,
+"ms": 18.342,
+"rss_mb": 554.418176
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 923.738 68935371",
+"wall_ms": 931.0,
+"ms": 923.738,
+"rss_mb": 232.947712
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 217.724 137647456 355434496",
+"wall_ms": 290.1,
+"ms": 217.724,
+"rss_mb": 355.762176
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[1695],\"size\":137647456}",
+"wall_ms": 12134.8,
+"ms": 1695,
+"rss_mb": 976.453632
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[1704],\"size\":137684315}",
+"wall_ms": 12162.7,
+"ms": 1704,
+"rss_mb": 887.996416
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 126.3,
+"rss_mb": 55.45984
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 137.1,
+"rss_mb": 65.273856
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 914.0,
+"rss_mb": 703.905792
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.059 0.059 0.059 33503",
+"wall_ms": 4.5,
+"ms": 0.059,
+"rss_mb": 2.179072
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 23.158 26352",
+"wall_ms": 28.5,
+"ms": 23.158,
+"rss_mb": 22.331392
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 7.269 33324 71696384",
+"wall_ms": 79.0,
+"ms": 7.269,
+"rss_mb": 72.138752
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[4],\"size\":33324}",
+"wall_ms": 136.4,
+"ms": 4,
+"rss_mb": 57.229312
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[2],\"size\":33711}",
+"wall_ms": 194.5,
+"ms": 2,
+"rss_mb": 74.088448
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.075 0.075 0.075 110950",
+"wall_ms": 3.8,
+"ms": 0.075,
+"rss_mb": 2.473984
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 28.768 67886",
+"wall_ms": 34.0,
+"ms": 28.768,
+"rss_mb": 22.626304
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 9.545 109586 73269248",
+"wall_ms": 82.9,
+"ms": 9.545,
+"rss_mb": 74.825728
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[6],\"size\":109586}",
+"wall_ms": 138.7,
+"ms": 6,
+"rss_mb": 58.146816
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[5],\"size\":110869}",
+"wall_ms": 203.3,
+"ms": 5,
+"rss_mb": 74.9568
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.160 0.160 0.160 553414",
+"wall_ms": 4.0,
+"ms": 0.16,
+"rss_mb": 4.538368
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 64.154 242366",
+"wall_ms": 69.5,
+"ms": 64.154,
+"rss_mb": 23.281664
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 21.195 545893 74874880",
+"wall_ms": 92.7,
+"ms": 21.195,
+"rss_mb": 75.153408
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[24],\"size\":545893}",
+"wall_ms": 237.0,
+"ms": 24,
+"rss_mb": 69.992448
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[23],\"size\":552142}",
+"wall_ms": 295.6,
+"ms": 23,
+"rss_mb": 87.588864
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.735 0.735 0.735 2214002",
+"wall_ms": 4.9,
+"ms": 0.735,
+"rss_mb": 12.419072
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 195.082 941586",
+"wall_ms": 200.6,
+"ms": 195.082,
+"rss_mb": 26.034176
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 44.186 2182302 79888384",
+"wall_ms": 115.9,
+"ms": 44.186,
+"rss_mb": 80.134144
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[74],\"size\":2182302}",
+"wall_ms": 360.6,
+"ms": 74,
+"rss_mb": 80.510976
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[71],\"size\":2207936}",
+"wall_ms": 422.0,
+"ms": 71,
+"rss_mb": 95.584256
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "extract",
+"tool": "blood",
+"out": "ok 5.307 5.307 5.307 34424833",
+"wall_ms": 22.1,
+"ms": 5.307,
+"rss_mb": 141.262848
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 262.268 34440600",
+"wall_ms": 269.3,
+"ms": 262.268,
+"rss_mb": 114.098176
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 68.057 34412934 180404224",
+"wall_ms": 141.3,
+"ms": 68.057,
+"rss_mb": 180.748288
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[447],\"size\":34412934}",
+"wall_ms": 5801.5,
+"ms": 447,
+"rss_mb": 729.088
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[442],\"size\":34421982}",
+"wall_ms": 5857.3,
+"ms": 442,
+"rss_mb": 776.044544
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "merge",
+"tool": "blood",
+"out": "ok 20.263 20.263 20.263 137696494",
+"wall_ms": 67.2,
+"ms": 20.263,
+"rss_mb": 554.418176
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 924.280 68935371",
+"wall_ms": 931.4,
+"ms": 924.28,
+"rss_mb": 232.914944
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 213.665 137647456 354140160",
+"wall_ms": 286.6,
+"ms": 213.665,
+"rss_mb": 354.418688
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[1697],\"size\":137647458}",
+"wall_ms": 12106.5,
+"ms": 1697,
+"rss_mb": 932.282368
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[1710],\"size\":137684314}",
+"wall_ms": 12113.2,
+"ms": 1710,
+"rss_mb": 893.50144
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 128.6,
+"rss_mb": 56.377344
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 142.7,
+"rss_mb": 64.208896
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 914.1,
+"rss_mb": 703.61088
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.062 0.062 0.062 33503",
+"wall_ms": 4.3,
+"ms": 0.062,
+"rss_mb": 2.179072
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 23.594 26352",
+"wall_ms": 28.9,
+"ms": 23.594,
+"rss_mb": 22.36416
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 7.050 33323 71696384",
+"wall_ms": 79.3,
+"ms": 7.05,
+"rss_mb": 72.17152
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[4],\"size\":33323}",
+"wall_ms": 132.5,
+"ms": 4,
+"rss_mb": 57.606144
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[2],\"size\":33710}",
+"wall_ms": 199.0,
+"ms": 2,
+"rss_mb": 75.431936
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.077 0.077 0.077 110950",
+"wall_ms": 3.8,
+"ms": 0.077,
+"rss_mb": 2.473984
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 29.015 67886",
+"wall_ms": 34.3,
+"ms": 29.015,
+"rss_mb": 22.642688
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 9.746 109586 71237632",
+"wall_ms": 82.6,
+"ms": 9.746,
+"rss_mb": 72.9088
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[6],\"size\":109586}",
+"wall_ms": 143.3,
+"ms": 6,
+"rss_mb": 58.228736
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[5],\"size\":110868}",
+"wall_ms": 200.3,
+"ms": 5,
+"rss_mb": 76.414976
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.163 0.163 0.163 553414",
+"wall_ms": 4.0,
+"ms": 0.163,
+"rss_mb": 4.521984
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 63.762 242366",
+"wall_ms": 69.0,
+"ms": 63.762,
+"rss_mb": 23.216128
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 22.094 545892 73859072",
+"wall_ms": 93.2,
+"ms": 22.094,
+"rss_mb": 74.21952
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[25],\"size\":545892}",
+"wall_ms": 236.8,
+"ms": 25,
+"rss_mb": 69.943296
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[22],\"size\":552141}",
+"wall_ms": 291.3,
+"ms": 22,
+"rss_mb": 87.670784
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.725 0.725 0.725 2214002",
+"wall_ms": 4.9,
+"ms": 0.725,
+"rss_mb": 12.402688
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 193.163 941586",
+"wall_ms": 198.8,
+"ms": 193.163,
+"rss_mb": 26.017792
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 47.824 2182300 79101952",
+"wall_ms": 118.6,
+"ms": 47.824,
+"rss_mb": 79.396864
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[74],\"size\":2182300}",
+"wall_ms": 360.0,
+"ms": 74,
+"rss_mb": 78.741504
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[68],\"size\":2207933}",
+"wall_ms": 417.3,
+"ms": 68,
+"rss_mb": 98.680832
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "extract",
+"tool": "blood",
+"out": "ok 4.591 4.591 4.591 34424833",
+"wall_ms": 20.8,
+"ms": 4.591,
+"rss_mb": 141.262848
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 274.088 34440600",
+"wall_ms": 280.8,
+"ms": 274.088,
+"rss_mb": 114.081792
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 71.231 34412933 179273728",
+"wall_ms": 147.7,
+"ms": 71.231,
+"rss_mb": 179.56864
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[441],\"size\":34412933}",
+"wall_ms": 5798.3,
+"ms": 441,
+"rss_mb": 703.77472
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[443],\"size\":34421980}",
+"wall_ms": 5897.3,
+"ms": 443,
+"rss_mb": 746.37312
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "merge",
+"tool": "blood",
+"out": "ok 21.040 21.040 21.040 137696494",
+"wall_ms": 68.4,
+"ms": 21.04,
+"rss_mb": 554.418176
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 932.975 68935371",
+"wall_ms": 940.2,
+"ms": 932.975,
+"rss_mb": 232.931328
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 215.300 137647454 354500608",
+"wall_ms": 289.5,
+"ms": 215.3,
+"rss_mb": 354.779136
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[1706],\"size\":137647454}",
+"wall_ms": 12138.2,
+"ms": 1706,
+"rss_mb": 922.370048
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[1957],\"size\":137684314}",
+"wall_ms": 12605.3,
+"ms": 1957,
+"rss_mb": 885.243904
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 144.3,
+"rss_mb": 56.311808
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 157.1,
+"rss_mb": 63.291392
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 986.0,
+"rss_mb": 703.152128
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.069 0.069 0.069 33503",
+"wall_ms": 5.7,
+"ms": 0.069,
+"rss_mb": 2.195456
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 26.765 26352",
+"wall_ms": 33.6,
+"ms": 26.765,
+"rss_mb": 22.315008
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 8.328 33323 71172096",
+"wall_ms": 87.2,
+"ms": 8.328,
+"rss_mb": 71.68
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[4],\"size\":33323}",
+"wall_ms": 150.8,
+"ms": 4,
+"rss_mb": 57.769984
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[2],\"size\":33710}",
+"wall_ms": 231.7,
+"ms": 2,
+"rss_mb": 75.399168
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.089 0.089 0.089 110950",
+"wall_ms": 4.2,
+"ms": 0.089,
+"rss_mb": 2.473984
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 30.513 67886",
+"wall_ms": 36.4,
+"ms": 30.513,
+"rss_mb": 22.577152
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 8.769 109582 72843264",
+"wall_ms": 88.2,
+"ms": 8.769,
+"rss_mb": 74.121216
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[6],\"size\":109582}",
+"wall_ms": 161.0,
+"ms": 6,
+"rss_mb": 58.146816
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[5],\"size\":110867}",
+"wall_ms": 230.8,
+"ms": 5,
+"rss_mb": 75.464704
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.189 0.189 0.189 553414",
+"wall_ms": 4.7,
+"ms": 0.189,
+"rss_mb": 4.521984
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 73.913 242366",
+"wall_ms": 79.9,
+"ms": 73.913,
+"rss_mb": 23.216128
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 19.416 545892 74661888",
+"wall_ms": 98.2,
+"ms": 19.416,
+"rss_mb": 75.022336
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[25],\"size\":545892}",
+"wall_ms": 256.3,
+"ms": 25,
+"rss_mb": 69.87776
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[23],\"size\":552142}",
+"wall_ms": 325.5,
+"ms": 23,
+"rss_mb": 85.44256
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.768 0.768 0.768 2214002",
+"wall_ms": 5.3,
+"ms": 0.768,
+"rss_mb": 12.419072
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 200.040 941586",
+"wall_ms": 206.3,
+"ms": 200.04,
+"rss_mb": 26.001408
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 46.758 2182300 81575936",
+"wall_ms": 124.5,
+"ms": 46.758,
+"rss_mb": 81.854464
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[76],\"size\":2182300}",
+"wall_ms": 391.7,
+"ms": 76,
+"rss_mb": 72.0896
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[70],\"size\":2207932}",
+"wall_ms": 462.9,
+"ms": 70,
+"rss_mb": 95.731712
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "extract",
+"tool": "blood",
+"out": "ok 5.694 5.694 5.694 34424833",
+"wall_ms": 22.9,
+"ms": 5.694,
+"rss_mb": 141.246464
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 260.880 34440600",
+"wall_ms": 268.2,
+"ms": 260.88,
+"rss_mb": 114.11456
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 70.218 34412933 179322880",
+"wall_ms": 151.6,
+"ms": 70.218,
+"rss_mb": 179.798016
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[455],\"size\":34412933}",
+"wall_ms": 5901.3,
+"ms": 455,
+"rss_mb": 728.285184
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[439],\"size\":34421980}",
+"wall_ms": 6562.1,
+"ms": 439,
+"rss_mb": 718.864384
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "merge",
+"tool": "blood",
+"out": "ok 19.339 19.339 19.339 137696494",
+"wall_ms": 69.9,
+"ms": 19.339,
+"rss_mb": 554.43456
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 974.470 68935371",
+"wall_ms": 982.7,
+"ms": 974.47,
+"rss_mb": 232.947712
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 220.857 137647454 354271232",
+"wall_ms": 300.0,
+"ms": 220.857,
+"rss_mb": 354.516992
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[3170],\"size\":137647454}",
+"wall_ms": 16527.4,
+"ms": 3170,
+"rss_mb": 795.017216
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[2134],\"size\":137684314}",
+"wall_ms": 13416.0,
+"ms": 2134,
+"rss_mb": 934.346752
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 151.7,
+"rss_mb": 57.229312
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 151.8,
+"rss_mb": 64.569344
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 1125.5,
+"rss_mb": 703.152128
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.479 0.479 0.479 33503",
+"wall_ms": 24.9,
+"ms": 0.479,
+"rss_mb": 2.179072
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 24.365 26352",
+"wall_ms": 30.9,
+"ms": 24.365,
+"rss_mb": 22.315008
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 6.913 33323 73744384",
+"wall_ms": 252.0,
+"ms": 6.913,
+"rss_mb": 75.464704
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[4],\"size\":33323}",
+"wall_ms": 144.0,
+"ms": 4,
+"rss_mb": 58.294272
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[5],\"size\":33711}",
+"wall_ms": 238.6,
+"ms": 5,
+"rss_mb": 76.054528
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.147 0.147 0.147 110950",
+"wall_ms": 6.7,
+"ms": 0.147,
+"rss_mb": 2.473984
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 39.358 67886",
+"wall_ms": 47.5,
+"ms": 39.358,
+"rss_mb": 22.757376
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 10.951 109587 71892992",
+"wall_ms": 102.1,
+"ms": 10.951,
+"rss_mb": 73.48224
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[6],\"size\":109587}",
+"wall_ms": 177.9,
+"ms": 6,
+"rss_mb": 59.31008
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[4],\"size\":110868}",
+"wall_ms": 247.0,
+"ms": 4,
+"rss_mb": 77.627392
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "extract",
+"tool": "blood",
+"out": "ok 0.179 0.179 0.179 553414",
+"wall_ms": 5.8,
+"ms": 0.179,
+"rss_mb": 4.521984
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 66.645 242366",
+"wall_ms": 72.9,
+"ms": 66.645,
+"rss_mb": 23.298048
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 20.689 545892 75874304",
+"wall_ms": 98.7,
+"ms": 20.689,
+"rss_mb": 76.1856
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[25],\"size\":545892}",
+"wall_ms": 256.3,
+"ms": 25,
+"rss_mb": 70.12352
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[23],\"size\":552142}",
+"wall_ms": 331.2,
+"ms": 23,
+"rss_mb": 87.90016
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "merge",
+"tool": "blood",
+"out": "ok 0.775 0.775 0.775 2214002",
+"wall_ms": 5.2,
+"ms": 0.775,
+"rss_mb": 12.419072
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 240.797 941586",
+"wall_ms": 247.1,
+"ms": 240.797,
+"rss_mb": 26.066944
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 48.746 2182300 80822272",
+"wall_ms": 128.6,
+"ms": 48.746,
+"rss_mb": 81.1008
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[76],\"size\":2182300}",
+"wall_ms": 397.1,
+"ms": 76,
+"rss_mb": 80.478208
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[71],\"size\":2207933}",
+"wall_ms": 454.4,
+"ms": 71,
+"rss_mb": 98.107392
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "extract",
+"tool": "blood",
+"out": "ok 6.523 6.523 6.523 34424833",
+"wall_ms": 48.9,
+"ms": 6.523,
+"rss_mb": 141.246464
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfkit",
+"out": "ok 264.249 34440600",
+"wall_ms": 271.9,
+"ms": 264.249,
+"rss_mb": 114.081792
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdf-lib/node",
+"out": "ok 70.867 34412933 180224000",
+"wall_ms": 150.6,
+"ms": 70.867,
+"rss_mb": 180.71552
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[531],\"size\":34412933}",
+"wall_ms": 6479.3,
+"ms": 531,
+"rss_mb": 699.056128
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "extract",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[443],\"size\":34421983}",
+"wall_ms": 6107.4,
+"ms": 443,
+"rss_mb": 720.470016
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "merge",
+"tool": "blood",
+"out": "ok 23.081 23.081 23.081 137696494",
+"wall_ms": 73.8,
+"ms": 23.081,
+"rss_mb": 554.43456
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfkit",
+"out": "ok 954.025 68935371",
+"wall_ms": 962.3,
+"ms": 954.025,
+"rss_mb": 232.947712
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdf-lib/node",
+"out": "ok 225.681 137647456 354369536",
+"wall_ms": 302.8,
+"ms": 225.681,
+"rss_mb": 354.664448
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdflib/hermes",
+"out": "ok {\"times\":[1710],\"size\":137647454}",
+"wall_ms": 12420.0,
+"ms": 1710,
+"rss_mb": 918.781952
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "merge",
+"tool": "cantoo/hermes",
+"out": "ok {\"times\":[1696],\"size\":137684314}",
+"wall_ms": 12075.8,
+"ms": 1696,
+"rss_mb": 882.982912
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 128.3,
+"rss_mb": 56.213504
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 142.2,
+"rss_mb": 63.32416
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "baseline",
+"tool": "hermes-decode-only",
+"out": "ok {\"times\":[0]}",
+"wall_ms": 949.8,
+"rss_mb": 761.954304
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 3.253 10899",
+"wall_ms": 1910.4,
+"ms": 3.253,
+"rss_mb": 25.034752
+},
+{
+"round": 0,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 2.323 35223",
+"wall_ms": 51.2,
+"ms": 2.323,
+"rss_mb": 23.609344
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 7.016 174167",
+"wall_ms": 42.9,
+"ms": 7.016,
+"rss_mb": 25.001984
+},
+{
+"round": 0,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 25.495 695915",
+"wall_ms": 61.9,
+"ms": 25.495,
+"rss_mb": 27.787264
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 15.079 34425603",
+"wall_ms": 52.4,
+"ms": 15.079,
+"rss_mb": 93.257728
+},
+{
+"round": 0,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 59.607 137698944",
+"wall_ms": 97.6,
+"ms": 59.607,
+"rss_mb": 232.456192
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 1.912 10899",
+"wall_ms": 38.8,
+"ms": 1.912,
+"rss_mb": 23.51104
+},
+{
+"round": 1,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 2.073 35223",
+"wall_ms": 38.1,
+"ms": 2.073,
+"rss_mb": 23.527424
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 7.039 174167",
+"wall_ms": 43.1,
+"ms": 7.039,
+"rss_mb": 25.051136
+},
+{
+"round": 1,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 25.832 695915",
+"wall_ms": 62.1,
+"ms": 25.832,
+"rss_mb": 27.967488
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 15.732 34425603",
+"wall_ms": 52.7,
+"ms": 15.732,
+"rss_mb": 93.175808
+},
+{
+"round": 1,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 64.089 137698944",
+"wall_ms": 102.5,
+"ms": 64.089,
+"rss_mb": 232.505344
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 1.988 10899",
+"wall_ms": 38.4,
+"ms": 1.988,
+"rss_mb": 23.494656
+},
+{
+"round": 2,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 2.070 35223",
+"wall_ms": 38.1,
+"ms": 2.07,
+"rss_mb": 23.59296
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 7.183 174167",
+"wall_ms": 44.0,
+"ms": 7.183,
+"rss_mb": 25.034752
+},
+{
+"round": 2,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 25.582 695915",
+"wall_ms": 62.6,
+"ms": 25.582,
+"rss_mb": 27.787264
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 20.307 34425603",
+"wall_ms": 57.2,
+"ms": 20.307,
+"rss_mb": 93.06112
+},
+{
+"round": 2,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 76.372 137698944",
+"wall_ms": 115.5,
+"ms": 76.372,
+"rss_mb": 232.40704
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 2.066 10899",
+"wall_ms": 40.7,
+"ms": 2.066,
+"rss_mb": 23.478272
+},
+{
+"round": 3,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 2.273 35223",
+"wall_ms": 40.7,
+"ms": 2.273,
+"rss_mb": 23.707648
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 7.574 174167",
+"wall_ms": 46.2,
+"ms": 7.574,
+"rss_mb": 25.06752
+},
+{
+"round": 3,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 26.886 695915",
+"wall_ms": 66.2,
+"ms": 26.886,
+"rss_mb": 27.967488
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 16.271 34425603",
+"wall_ms": 56.1,
+"ms": 16.271,
+"rss_mb": 93.126656
+},
+{
+"round": 3,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 59.672 137698944",
+"wall_ms": 100.4,
+"ms": 59.672,
+"rss_mb": 232.505344
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 2.171 10899",
+"wall_ms": 41.4,
+"ms": 2.171,
+"rss_mb": 23.59296
+},
+{
+"round": 4,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 2.330 35223",
+"wall_ms": 41.4,
+"ms": 2.33,
+"rss_mb": 23.560192
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 7.338 174167",
+"wall_ms": 44.5,
+"ms": 7.338,
+"rss_mb": 24.920064
+},
+{
+"round": 4,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 26.741 695915",
+"wall_ms": 63.0,
+"ms": 26.741,
+"rss_mb": 27.77088
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 15.079 34425603",
+"wall_ms": 52.2,
+"ms": 15.079,
+"rss_mb": 93.192192
+},
+{
+"round": 4,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 56.415 137698944",
+"wall_ms": 94.5,
+"ms": 56.415,
+"rss_mb": 232.341504
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 2.126 10899",
+"wall_ms": 39.0,
+"ms": 2.126,
+"rss_mb": 23.461888
+},
+{
+"round": 5,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 2.270 35223",
+"wall_ms": 40.2,
+"ms": 2.27,
+"rss_mb": 23.625728
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 7.715 174167",
+"wall_ms": 47.5,
+"ms": 7.715,
+"rss_mb": 25.001984
+},
+{
+"round": 5,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 26.755 695915",
+"wall_ms": 66.1,
+"ms": 26.755,
+"rss_mb": 27.983872
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 18.299 34425603",
+"wall_ms": 55.8,
+"ms": 18.299,
+"rss_mb": 93.208576
+},
+{
+"round": 5,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 56.543 137698944",
+"wall_ms": 95.8,
+"ms": 56.543,
+"rss_mb": 232.423424
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 28.722 10899",
+"wall_ms": 66.2,
+"ms": 28.722,
+"rss_mb": 23.461888
+},
+{
+"round": 6,
+"file": "small-5p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 2.135 35223",
+"wall_ms": 39.3,
+"ms": 2.135,
+"rss_mb": 23.576576
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 7.013 174167",
+"wall_ms": 43.6,
+"ms": 7.013,
+"rss_mb": 24.90368
+},
+{
+"round": 6,
+"file": "medium-100p",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 25.993 695915",
+"wall_ms": 62.7,
+"ms": 25.993,
+"rss_mb": 27.8528
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "extract",
+"tool": "pdfium(py)",
+"out": "ok 14.685 34425603",
+"wall_ms": 61.1,
+"ms": 14.685,
+"rss_mb": 93.208576
+},
+{
+"round": 6,
+"file": "large-scan",
+"op": "merge",
+"tool": "pdfium(py)",
+"out": "ok 51.967 137698944",
+"wall_ms": 91.5,
+"ms": 51.967,
+"rss_mb": 232.40704
+}
+]

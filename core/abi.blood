@@ -1,0 +1,104 @@
+namespace pdfkit
+
+/// Extra ABI codes beyond `code_of`: bad merge frame layout, invalid (non UTF-8) argument.
+pub const E_FRAME: i64 = -17
+pub const E_ARG: i64 = -18
+
+/// Map a pdf.Error to a stable negative ABI code.
+pub fn code_of(e: pdf.Error) -> i64 {
+    match e {
+        .InvalidHeader => -1
+        .MissingStartXref => -2
+        .InvalidXref { .. } => -3
+        .InvalidTrailer => -4
+        .InvalidObject { .. } => -5
+        .InvalidStream { .. } => -6
+        .UnexpectedEof { .. } => -7
+        .DepthLimitExceeded => -8
+        .CycleDetected { .. } => -9
+        .ObjectNotFound { .. } => -10
+        .BadDecompress { .. } => -11
+        .Unsupported { .. } => -12
+        .InvalidPageTree { .. } => -13
+        .InvalidPageRange { .. } => -14
+        .LimitExceeded { .. } => -15
+        .Syntax { .. } => -16
+    }
+}
+
+fn copy_out(src: [u8], mut out: [u8]) -> i64 {
+    let n = src.len()
+    if n <= out.len() {
+        let i: u64 = 0
+        while i < n {
+            out[i] = src[i]
+            i = i + 1
+        }
+    }
+    n.to_i64()
+}
+
+/// ABI version.
+@export("pdfk_version")
+pub fn abi_version() -> u64 { 1 }
+
+/// Page count, or a negative error code.
+@export("pdfk_page_count")
+pub fn x_page_count(data: [u8]) -> i64 {
+    try { page_count(data)?.to_i64() } catch { e => code_of(e) }
+}
+
+/// Validate a 1-based page spec against `total`. Returns the number of selected pages (>= 1), or a negative code.
+@export("pdfk_check_spec")
+pub fn x_check_spec(spec: [u8], total: u64) -> i64 {
+    try {
+        let s = std.text.from_utf8_slice(spec) ?? return E_ARG
+        let v = pdf.parse_page_spec(s, total)?
+        v.len().to_i64()
+    } catch { e => code_of(e) }
+}
+
+/// Select pages. Returns output length (call again with a larger buffer if > out.len()), or negative error.
+@export("pdfk_select")
+pub fn x_select(data: [u8], spec: [u8], mut out: [u8]) -> i64 {
+    try {
+        let s = std.text.from_utf8_slice(spec) ?? return E_ARG
+        let r = select_pages(data, s)?
+        copy_out(r.view_of(), mut out)
+    } catch { e => code_of(e) }
+}
+
+/// Merge: `frames` is repeated [u32 LE length][pdf bytes].
+@export("pdfk_merge")
+pub fn x_merge(frames: [u8], mut out: [u8]) -> i64 {
+    try {
+        let w = pdf.Writer.new(frames.len())
+        let count: u64 = 0
+        let total_pages: u64 = 0
+        let at: u64 = 0
+        while at < frames.len() {
+            if at + 4 > frames.len() { return E_FRAME }
+            let n: u64 = frames[at].to_u64() + (frames[at + 1].to_u64() << 8) + (frames[at + 2].to_u64() << 16) + (frames[at + 3].to_u64() << 24)
+            at = at + 4
+            if n > frames.len() - at { return E_FRAME }
+            if n == 0 { return E_FRAME }
+            total_pages = total_pages + page_count(frames[at..at + n])?
+            if total_pages > pdf.MAX_PAGES { return -15 }
+            append_all(mut w, frames[at..at + n])?
+            at = at + n
+            count = count + 1
+        }
+        if count == 0 { return E_FRAME }
+        pdf.finish_pdf(mut w)?
+        copy_out(w.out.view_of(), mut out)
+    } catch { e => code_of(e) }
+}
+
+/// Raw text (ASCII fonts only). Length or negative error.
+@export("pdfk_text")
+pub fn x_text(data: [u8], mut out: [u8]) -> i64 {
+    try {
+        let t = extract_text(data)?
+        copy_out(t.view_of(), mut out)
+    } catch { e => code_of(e) }
+}

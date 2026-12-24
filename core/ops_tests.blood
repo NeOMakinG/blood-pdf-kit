@@ -1,0 +1,72 @@
+namespace pdfkit
+
+fn sample(n: u64) -> std.bytes.Bytes {
+    // Minimal PDF with n pages; xref offsets computed as we go.
+    let out = std.bytes.Bytes.new()
+    let offs = std.Vec<u64>.new()
+    out.push_str("%PDF-1.4\n")
+    offs.push(out.len())
+    out.push_str("1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n")
+    offs.push(out.len())
+    let kids = ""
+    let i: u64 = 0
+    while i < n {
+        kids = "$kids ${3 + i} 0 R"
+        i = i + 1
+    }
+    out.push_str("2 0 obj\n<< /Type /Pages /Count $n /Kids [$kids] >>\nendobj\n")
+    i = 0
+    while i < n {
+        offs.push(out.len())
+        out.push_str("${3 + i} 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 200] >>\nendobj\n")
+        i = i + 1
+    }
+    let xref = out.len()
+    out.push_str("xref\n0 ${offs.len() + 1}\n0000000000 65535 f \n")
+    i = 0
+    while i < offs.len() {
+        let o = offs[i]
+        out.push_str("${pad10(o)} 00000 n \n")
+        i = i + 1
+    }
+    out.push_str("trailer\n<< /Size ${offs.len() + 1} /Root 1 0 R >>\nstartxref\n$xref\n%%EOF\n")
+    out
+}
+
+fn pad10(v: u64) -> str {
+    let s = "$v"
+    while s.len() < 10 { s = "0$s" }
+    s
+}
+
+test "garbage is not a pdf" {
+    let r = try { page_count(b"nope")? } catch { e => 0 }
+    assert r == 0
+}
+
+test "page count" {
+    let d = sample(4)
+    assert page_count(d)? == 4
+}
+
+test "select pages" {
+    let d = sample(5)
+    let out = select_pages(d, "2-3,5")?
+    assert page_count(out)? == 3
+}
+
+test "merge" {
+    let a = sample(2)
+    let b = sample(3)
+    let w = pdf.Writer.new(a.len() + b.len())
+    append_all(mut w, a)?
+    append_all(mut w, b)?
+    pdf.finish_pdf(mut w)?
+    assert page_count(w.out)? == 5
+}
+
+test "bad spec rejected" {
+    let d = sample(2)
+    let r = try { select_pages(d, "9")? } catch { e => std.bytes.Bytes.new() }
+    assert r.len() == 0
+}

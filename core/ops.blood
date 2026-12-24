@@ -1,0 +1,36 @@
+namespace pdfkit
+
+/// Number of pages in `data`.
+pub fn page_count(data: [u8]) -> u64 fails { pdf.Error } {
+    let doc = pdf.parse_doc(data)?
+    let pages = pdf.collect_pages(data, mut doc)?
+    pages.len()
+}
+
+/// New PDF holding the pages named by `spec` (1-based, e.g. "1-3,5,8-").
+pub fn select_pages(data: [u8], spec: str) -> std.bytes.Bytes fails { pdf.Error } {
+    let doc = pdf.parse_doc(data)?
+    let pages = pdf.collect_pages(data, mut doc)?
+    let selected = pdf.parse_page_spec(spec, pages.len())?
+    let writer = pdf.Writer.new(data.len())
+    pdf.append_doc_pages(mut writer, data, mut doc, pages.view_of(), selected.view_of())?
+    pdf.finish_pdf(mut writer)?
+    writer.out
+}
+
+/// Append every page of `data` to `writer` (merge building block).
+pub fn append_all(mut writer: pdf.Writer, data: [u8]) fails { pdf.Error } {
+    let doc = pdf.parse_doc(data)?
+    let pages = pdf.collect_pages(data, mut doc)?
+    let all = pdf.parse_page_spec("1-", pages.len())?
+    pdf.append_doc_pages(mut writer, data, mut doc, pages.view_of(), all.view_of())?
+}
+
+/// Raw text of the whole document (ASCII fonts only; see pkg/pdf limits).
+pub fn extract_text(data: [u8]) -> std.bytes.Bytes fails { pdf.Error } {
+    let doc = pdf.parse_doc(data)?
+    let pages = pdf.collect_pages(data, mut doc)?
+    let text = std.bytes.Bytes.new()
+    pdf.extract_all_text(data, mut doc, pages.view_of(), mut text)?
+    text
+}

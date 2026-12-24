@@ -1,0 +1,6 @@
+tests/fixtures/
+*.so
+*.a
+node_modules/
+build/
+.blood/

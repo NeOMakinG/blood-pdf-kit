@@ -513,5 +513,15 @@
   "pdfium_engine_4abi": 19152908,
   "note": "platform figure has no kit code and no Blood core; not a kit figure"
  },
- "timing_note": "15 fresh-process runs per engine (am force-stop before each). cold = first Engine in the process (library load + init). warm = 20 repeated opens in the same process. Same fixture, 1080 px, bitmap.eraseColor in both engines. Earlier single-process figures superseded."
+ "timing_note": "15 fresh-process runs per engine (am force-stop before each). cold = first Engine in the process (library load + init). warm = 20 repeated opens in the same process. Same fixture, 1080 px, bitmap.eraseColor in both engines. Earlier single-process figures superseded.",
+ "size_components_arm64_bytes": {
+  "react-native-pdf_native_libs_raw": 5203552,
+  "react-native-pdf_native_libs_compressed": 2612515,
+  "androidpdfviewer_classes_jar_raw": 83269,
+  "pdfiumandroid_classes_jar_raw": 213042,
+  "blood_core_so_stripped": 321064,
+  "blood_core_so_gzip": 174127,
+  "jni_shim_so": 6736,
+  "note": "Component sizes from the published AARs (jni/arm64-v8a, classes.jar before R8) and our build outputs. Not a full minimal-app APK/IPA delta; that needs the bridge."
+ }
 }

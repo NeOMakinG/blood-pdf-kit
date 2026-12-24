@@ -7,7 +7,7 @@ No PDFium is bundled.
 - **Android:** the platform `PdfRenderer` (text, search, forms and passwords on Android 15+).
 - **Blood core (`core/`):** page count, split/extract, merge and raw text on `pkg/pdf`, exposed as a C ABI (`pdfk_*`). It works the same on both platforms.
 
-Status: **paused.** A value gate on the Blood core (see [docs/gate/value-gate.md](docs/gate/value-gate.md)) found it about 3x faster than pdf-lib on Node on large files (like-for-like, one machine) but less reliable (84% vs 98% of a 254-file corpus) and not better on memory. The React Native package is not ready and no release is planned until that is resolved. The native engines, the Blood core and the C ABI are built and tested.
+Status: **paused.** A value gate on the Blood core (see [docs/gate/value-gate.md](docs/gate/value-gate.md)) found it about 3x faster than pdf-lib on Node on large files (like-for-like, one machine) but less reliable (84% vs 98% of a 254-file corpus) and not better on memory. The React Native package is not ready and no release is planned until that is resolved. Merge and split already exist elsewhere: react-native-pdf-jsi (native, PDFium) and pdf-lib / @cantoo/pdf-lib (pure JS, more reliable on our corpus), and iOS PDFKit does it for free. The 'Why' table below compares only with react-native-pdf; see docs/features.md for the wider field. The native engines, the Blood core and the C ABI are built and tested.
 The React Native surface is not published yet: it depends on [blood-react-native](https://github.com/NeOMakinG/blood-react-native), which has not shipped packaging.
 Until then you use the Kotlin and Swift APIs below directly. See [docs/adr/0001-scope.md](docs/adr/0001-scope.md) for scope and non-goals.
 
@@ -16,8 +16,8 @@ Until then you use the Kotlin and Swift APIs below directly. See [docs/adr/0001-
 | | react-native-pdf (~990k/week) | blood-pdf-kit |
 |---|---|---|
 | Native code added on Android arm64 | 5.2 MB (2.6 MB compressed) of PDFium | 0.32 MB (0.17 MB compressed), plus the bridge runtime (not measured yet) |
-| Text search, text extraction | no (react-native-pdf-renderer 4.0.0-next adds search) | yes (iOS; Android 15+) |
-| Merge, split, extract pages | no | yes (all versions) |
+| Text search, text extraction | no (react-native-pdf-renderer 4.0.0-next adds search) | platform engines only (iOS; Android 15+); the Blood core's raw text is not usable |
+| Merge, split, extract pages | no | yes, but less reliable than pdf-lib (84% vs 98% on a 254-file stress corpus) |
 | Form-field reading | no | yes (iOS; Android 15+) |
 | Render speed | PDFium | PdfRenderer, within ~6% on the emulator: no speed claim |
 | Viewer component | yes | **no** (headless in v0.1) |
@@ -31,7 +31,8 @@ Other libraries are closer than react-native-pdf: see the competitor table in [d
 | Open, page count, size, render to PNG/JPEG | yes | yes | yes |
 | Password, text, search, form fields | yes | no (`E_UNSUPPORTED`) | yes |
 | Metadata, outline, rotate | yes | not yet | not yet |
-| Split/extract, merge, raw text (Blood core) | yes | yes | yes |
+| Split/extract, merge (Blood core) | yes, ~84% of a 254-file stress corpus (pdf-lib: 98%) | same | same |
+| Raw text (Blood core) | not usable: fails on most real fonts (23% of Latin files reach 90% recall) | same | same |
 
 `PdfRendererPreV` could bring the Android 15 features to Android 12-14 with SDK extension 13. It is in the code behind `PdfEngine.experimentalPreV`,
 untested on hardware, and not counted as support.
@@ -84,8 +85,8 @@ Engine (platform; handles are ints, errors are `E_*` codes):
 Errors (Kotlin and Swift engines; core errors are `E_CORE_<code>` in Kotlin and `PdfCoreError.code` in Swift, encrypted files are `-12`): `E_NOT_FOUND`, `E_INVALID_PDF`, `E_LOCKED`, `E_WRONG_PASSWORD`, `E_BAD_HANDLE`, `E_BAD_PAGE`, `E_RENDER`, `E_WRITE`, `E_ARG`, `E_UNSUPPORTED`.
 Render limits: width up to 16384 px and 64 megapixels.
 
-Core (`PdfCore`): `pageCount`, `checkSpec`, `select(pdf, "1-3,5,8-")`, `merge([pdf])`, `text`. The C ABI is documented in [docs/abi.md](docs/abi.md).
-Core limits: encrypted files are rejected (`E_UNSUPPORTED`), and text covers simple fonts only.
+Core (`PdfCore`): `pageCount`, `checkSpec`, `select(pdf, "1-3,5,8-")`, `merge([pdf])`, `text` (`text` is not usable on most real documents, see the gate report). The C ABI is documented in [docs/abi.md](docs/abi.md).
+Core limits: encrypted files are rejected (`E_UNSUPPORTED`), text covers simple fonts only, and 16% of the stress corpus could not be processed (invalid xref and other parse errors).
 
 ## TypeScript API
 

@@ -35,9 +35,11 @@ Corrections after an independent review (kept here on purpose): (a) the first dr
   This is **outside any app**, and **the React Native bridge cost is not included** (JSI/Nitro calls, copying a 69 MB buffer across the bridge would add to every native option).
   Inputs: a 5-page and a 100-page text+vector PDF, and a synthetic 69 MB, 140-page scan-like PDF (noisy JPEG pages). Real scans may differ.
 - Hermes: pdf-lib bundles were run in the Hermes CLI (v0.13, `-O`, with `-Xes6-class` because Metro normally transpiles classes). Hermes has no filesystem, so input is embedded as base64, which costs 704 MB of RSS for the large file before any PDF work
-  (decode-only baseline). Hermes memory figures for the large file are therefore not meaningful; its inner times are.
+  (a baseline run that loads the script with the base64 string but does not decode or run the PDF work, so the real cost is somewhat higher). Hermes memory figures for the large file are therefore not meaningful; its inner times are.
   Node (V8 JIT) is the favourable case for JS in the large rows.
 - Not measured: react-native-pdf-jsi in an app (needs a full React Native build), peak memory inside a real app, Android devices.
+
+Known harness limits (from review): the pass criterion treats an unavailable render comparison as not failed (0 Blood outputs had no render comparison); text recall is a word-multiset metric (no order, no false positives, `\w+` tokens are crude for CJK); the text table's "reference words < 5" bucket is not proven to be graphics-only; PDFium rows were run after, not interleaved with, the others; failure causes in section 4 are error codes and one verified cluster, not full root-cause analyses.
 
 ## 3. Speed and memory (Mac mini M4, native)
 

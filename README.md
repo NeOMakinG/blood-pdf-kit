@@ -7,7 +7,7 @@ No PDFium is bundled.
 - **Android:** the platform `PdfRenderer` (text, search, forms and passwords on Android 15+).
 - **Blood core (`core/`):** page count, split/extract, merge and raw text on `pkg/pdf`, exposed as a C ABI (`pdfk_*`). It works the same on both platforms.
 
-Status: **paused.** A value gate on the Blood core (see [docs/gate/value-gate.md](docs/gate/value-gate.md)) found it 10-12x faster than pdf-lib on large files but much less reliable (84% vs 98% of a 254-file corpus) and not better on memory. The React Native package is not ready and no release is planned until that is resolved. The native engines, the Blood core and the C ABI are built and tested.
+Status: **paused.** A value gate on the Blood core (see [docs/gate/value-gate.md](docs/gate/value-gate.md)) found it faster than pdf-lib on large files (about 4-6x end to end on one machine) but less reliable (84% vs 98% of a 254-file corpus) and not better on memory. The React Native package is not ready and no release is planned until that is resolved. The native engines, the Blood core and the C ABI are built and tested.
 The React Native surface is not published yet: it depends on [blood-react-native](https://github.com/NeOMakinG/blood-react-native), which has not shipped packaging.
 Until then you use the Kotlin and Swift APIs below directly. See [docs/adr/0001-scope.md](docs/adr/0001-scope.md) for scope and non-goals.
 

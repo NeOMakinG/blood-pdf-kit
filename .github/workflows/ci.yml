@@ -28,9 +28,21 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
-      - name: swift test
+      - name: Install Blood
+        run: |
+          mkdir -p "$HOME/blood-dl" && cd "$HOME/blood-dl"
+          curl -fsSLO "https://github.com/anomalyco/blood/releases/download/${BLOOD_VERSION}/blood-${BLOOD_VERSION#v}-macos-arm64.tar.gz"
+          curl -fsSLO "https://github.com/anomalyco/blood/releases/download/${BLOOD_VERSION}/SHA256SUMS.txt"
+          grep "macos-arm64.tar.gz" SHA256SUMS.txt | shasum -a 256 -c -
+          tar xzf blood-*-macos-arm64.tar.gz
+          find . -name blood -type f -perm -u+x | head -1 | xargs -I{} dirname {} | xargs -I{} realpath {} >> "$GITHUB_PATH"
+      - name: swift test (PDFKit engine)
         working-directory: ios
         run: swift test
+      - name: swift test (with Blood core linked)
+        run: |
+          OUT="$RUNNER_TEMP/pdfk" scripts/build_ios_native.sh macos-arm64
+          cd ios && BLOOD_PDFK_LIB="$RUNNER_TEMP/pdfk" swift test
   android:
     runs-on: ubuntu-latest
     steps:

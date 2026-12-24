@@ -36,11 +36,12 @@ Sources: npm metadata and each package's README or docs (checked 2026-12-24). Ce
 | react-native-pdf-thumbnail 2.0.0 | ~44k | PdfRenderer, PDFKit | no | no | no | no | no | none |
 | @react-native-documents/viewer 4.1.0 | ~56k | QuickLook / system | system preview | no | system | no | no | none |
 | expo-pdf-text-extract 1.1.0 | ~5.5k | PDFKit, PDFBox | no | text extraction only | ? | no | no | PDFBox (Android) |
+| pdf-lib 1.17.1, @cantoo/pdf-lib 2.11.1 | ~41M, n/a | pure JS | no | no | no (no text extraction) | no | fill/read | yes (copy pages) | none (JS) |
 | react-native-pdf-lib 1.0.0 | ~1.3k | native PDF libs | no | no | no | no | modify/create (last published 2020) | 56 MB package |
 | @pdftron/react-native-pdf | ~11k | commercial SDK | yes | yes | yes | yes | not documented in its API.md | commercial licence |
-| **blood-pdf-kit** (headless) | new | PdfRenderer, PDFKit, Blood core | no | yes (iOS; Android 15+) | yes (iOS; Android 15+) | read (iOS; Android 15+) | yes, in the core, all Android/iOS versions, no PDFium | 0.32 MB core (arm64) + bridge runtime |
+| **blood-pdf-kit** (headless, paused) | new | PdfRenderer, PDFKit, Blood core | no | platform engines: iOS; Android 15+ (core raw text unusable) | iOS; Android 15+ | read (iOS; Android 15+) | core select/merge, about 84% corpus success vs 98% for pdf-lib | 0.32 MB core (arm64), bridge runtime unmeasured |
 
 Honest reading: react-native-better-pdf (Sept 2026) uses the same engines and the same Android version rules as this kit and already covers viewing, search, passwords and forms.
 react-native-pdf-jsi covers merge/split/extract but with PDFium.
-What this kit adds is page processing (select, merge, raw text) in a small Blood core that works without OS-engine support, headless, at a smaller native size.
+The kit's page processing (select, merge) in a small Blood core is faster on large files but less reliable than pdf-lib (84% vs 98% on a stress corpus), and its raw text is not usable on most fonts; see docs/gate/value-gate.md. Native size claims cover the core only; the bridge runtime is unmeasured.
 It is not a viewer and does not replace react-native-better-pdf; it can sit beside one.

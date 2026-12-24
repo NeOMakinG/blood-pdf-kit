@@ -44,7 +44,7 @@ Known harness limits (from review): the pass criterion treats an unavailable ren
 ## 3. Speed and memory (Mac mini M4, native)
 
 Inner time = time of the operation inside the process. **Blood's inner time covers only the C ABI call; file read/write are outside it, whereas the pdf-lib, PDFium and PDFKit timers include file I/O.**
-Whole-process wall time (below) includes process start and I/O for every tool and is the like-for-like figure. RSS = peak resident set of the process; Blood and pdf-lib/Node hold the input in memory, PDFium and PDFKit open by path.
+Whole-process wall time (below) includes process start and I/O for every tool, but also each runtime's start-up (Node about 40 ms, Python about 38 ms), so it penalises the interpreted tools; the fairest single figure is the in-process time of JS/PDFium tools (which includes file I/O) against Blood's whole process (which includes launch and I/O). RSS = peak resident set of the process; Blood and pdf-lib/Node hold the input in memory, PDFium and PDFKit open by path.
 
 | Case | Blood core | PDFKit | PDFium (pypdfium2) | pdf-lib on Node | pdf-lib on Hermes |
 |---|---|---|---|---|---|
@@ -57,10 +57,10 @@ Whole-process wall time (below) includes process start and I/O for every tool an
 Whole-process wall time on the 69 MB file (median of 7): extract Blood 22.5 ms, PDFium 55.8, pdf-lib/Node 142, PDFKit 268, pdf-lib/Hermes 5901; merge Blood 69.9, PDFium 97.6, pdf-lib/Node 290, PDFKit 932, pdf-lib/Hermes 12294.
 
 Reading:
-- **Speed: borderline.** Like-for-like on the M4 (Node's in-process time including file I/O, versus Blood's whole process including launch and I/O): 68.5 ms / 22.5 ms = 3.0x for extract and 215 / 69.9 = 3.1x for merge. The inner-call-only ratios (12x, 10x) overstate it, and whole-process wall for Node (142/290 ms) is unfair to JS because it includes Node start-up that an app does not pay. Against pdf-lib on Hermes the inner times differ by about 80x (446 vs 5.7 ms) and 80x (1706 vs 21 ms), with I/O excluded on both sides. Against PDFium, whole process, 2.5x (extract) and 1.4x (merge).
+- **Speed: borderline.** Like-for-like on the M4 (Node's in-process time including file I/O, versus Blood's whole process including launch and I/O): 68.5 ms / 22.5 ms = 3.0x for extract and 215 / 69.9 = 3.1x for merge. The inner-call-only ratios (12x, 10x) overstate it, and whole-process wall for Node (142/290 ms) is unfair to JS because it includes Node start-up that an app does not pay. Against pdf-lib on Hermes the inner times differ by about 80x (446 vs 5.7 ms) and 80x (1706 vs 21 ms), with I/O excluded on both sides. Against PDFium on the same basis (its in-process time with I/O vs Blood's whole process) PDFium is slightly faster: 15.7 vs 22.5 ms extract, 59.6 vs 69.9 ms merge; on inner call only Blood is 2.7x/2.8x faster. Whole-process wall time penalises Python start-up (about 38 ms) and is not used here.
   An independent re-run by a reviewer on a loaded Linux x86 host, with matched accounting, saw only about 1.4-1.5x over pdf-lib/Node, so the margin is hardware dependent and the 3x bar is not robust.
 - **Peak memory: fails.** Extract is 141 MB vs 180 MB for pdf-lib/Node (1.3x less) and 93 MB for PDFium. Merge is 554 MB, which is **more** than pdf-lib/Node (355 MB) and 2.4x PDFium (232 MB). There is no 3x memory advantage.
-- PDFKit on iOS does the same job for free: 11x (extract) and 13x (merge) slower end to end on the large file, with less memory on merge (233 vs 554 MB) and similar on extract (114 vs 141 MB).
+- PDFKit on iOS does the same job for free: about 12x (extract) and 13x (merge) slower end to end on the large file, with less memory on merge (233 vs 554 MB) and similar on extract (114 vs 141 MB).
 - Hermes memory on the large file is dominated by embedding the input (704 MB before any work), so it is not reported; small/medium Hermes RSS is also mostly that baseline. Hermes inner times are valid, Hermes is not slower than Node in every row (5-page extract: 4 ms vs 7 ms).
 - Blood's merge keeps both the inputs and the framed copy in memory (about 138 MB extra at this size); a leaner wrapper would lower it but not below pdf-lib/Node's 355 MB at this size.
 
@@ -107,7 +107,7 @@ It would also not give Android below 15 a useful text path.
 
 | Criterion | Required | Measured | Result |
 |---|---|---|---|
-| Speed vs best JS on large files | >= 3x faster, or | like-for-like 3.0x extract, 3.1x merge vs pdf-lib on Node on the M4 (inner call only: 12x/10x; 1.4-1.5x on a reviewer's loaded x86 host); about 80x vs pdf-lib on Hermes | borderline: right at the bar, hardware dependent |
+| Speed vs best JS on large files | >= 3x faster, or | like-for-like 3.0x extract, 3.1x merge vs pdf-lib on Node on the M4 (inner call only: 12x/10x; 1.4-1.5x on a reviewer's loaded x86 host, not in the receipts); about 80x vs pdf-lib on Hermes | borderline: right at the bar, hardware dependent |
 | Peak memory vs best JS on large files | >= 3x less, or | 1.3x less (extract), 1.6x more (merge) | fail |
 | Corpus success rate | no worse than pdf-lib | 84.3% vs 98.4% as shipped (93.4% vs 98.3% excluding a 25-file parser quirk) | **fail** |
 | Text useful for search/LLM | good enough, else drop | 23% of Latin files >= 90% recall, 0% otherwise | drop |

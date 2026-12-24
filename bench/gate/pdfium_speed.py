@@ -1,7 +1,7 @@
 # Appends PDFium (pypdfium2) proxy rows to speed.json, same method (fresh process, /usr/bin/time -l, interleaving not needed: run after the main run on an idle machine)
 import json, subprocess, re, sys, time, os
 G = os.getcwd(); out = sys.argv[1]; rounds = int(sys.argv[2])
-R = json.load(open(out)); py = os.path.expanduser("~/bloodkit-pdf/venv/bin/python")
+R = json.load(open(out)); py = os.path.join(os.environ.get("GATE_TOOLS", os.path.expanduser("~/gate-tools")), "venv/bin/python")
 files = {"small-5p": "large/small-5p.pdf", "medium-100p": "large/medium-100p.pdf", "large-scan": "large/large-scan.pdf"}
 for r in range(rounds):
     for fn, p in files.items():

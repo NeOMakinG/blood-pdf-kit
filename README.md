@@ -49,7 +49,7 @@ cd android && ./gradlew :lib:assembleRelease
 ```kotlin
 val engine = PdfEngine()
 val doc = engine.open(path, password = null)
-engine.renderToFile(doc, page = 0, width = 1080, format = "jpeg", quality = 85, path = out)
+engine.renderToFile(doc, i = 0, width = 1080, format = "jpeg", quality = 85, path = out)
 val hits = engine.search(doc, "invoice")            // Android 15+
 val firstTwo = PdfCore.select(File(path).readBytes(), "1-2")   // any version
 val merged = PdfCore.merge(listOf(a, b))
@@ -59,7 +59,7 @@ engine.close(doc)
 iOS (Swift package in `ios/`):
 ```sh
 scripts/build_ios_native.sh ios-arm64    # libpdfk.a
-BLOOD_PDFK_LIB=$PWD/build/ios/ios-arm64 swift build   # links the core and enables PdfCore
+(cd ios && BLOOD_PDFK_LIB=$PWD/../build/ios/ios-arm64 swift build)   # host build; links the core and enables PdfCore. For devices build in Xcode with the same variable
 ```
 ```swift
 let engine = PdfEngine()
@@ -117,7 +117,7 @@ Emulator numbers (API 35 x86_64, not a phone; PDFium is about 2x faster on the c
 | Peak PSS, bitmap per page / reused | 48 / 51 MB | 44 / 47 MB |
 | Native code added, arm64 | 0.32 MB (0.17 MB gz) | 5.2 MB (2.6 MB zip) |
 
-We claim a size and capability advantage, not a rendering speed advantage.
+Against react-native-pdf specifically we claim a native-size advantage, not a rendering speed advantage; other packages already cover merge/split/search (see docs/features.md).
 Still to come: a full minimal-app APK/IPA delta including the bridge runtime, and physical-device numbers.
 
 ## Known limits

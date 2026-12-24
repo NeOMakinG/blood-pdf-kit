@@ -11,7 +11,7 @@ Status: superseded by docs/gate/value-gate.md (2026-12-24): its claim that no pa
 | react-native-pdf-renderer | ~92k | Android PdfRenderer and iOS PDFKit viewer. No text, search or editing. |
 | @react-native-documents/viewer | ~56k | Opens the system viewer. Nothing programmable. |
 | react-native-pdf-thumbnail | ~44k | Thumbnails only. |
-| react-native-pdf-lib | ~1.3k | Last release 2022. Ships a 56 MB package. |
+| react-native-pdf-lib | ~1.3k | Last release 2020. Ships a 56 MB package. |
 
 No incumbent offers text extraction, search, merge, split, rotate, metadata, outline or form reading.
 No package combines them behind one small API.

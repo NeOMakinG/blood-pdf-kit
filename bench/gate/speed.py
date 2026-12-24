@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Speed + peak memory gate (run on the Mac mini, arm64 native). Interleaved rounds; each run is a fresh process measured with /usr/bin/time -l.
-Usage: speed.py <gate_dir> <out.json> [rounds=5]
+Usage: GATE_TOOLS=<dir with tools/node-*, tools/hermes, venv> speed.py <gate_dir> <out.json> [rounds=5]
 Memory is the process max RSS. Hermes runs embed the input as base64 in the script, so a baseline run (decode only) is recorded and subtracted in the summary."""
 import sys, os, json, subprocess, re, base64, statistics as st, time
 G, outj = sys.argv[1], sys.argv[2]; rounds = int(sys.argv[3]) if len(sys.argv) > 3 else 5
-env = dict(os.environ, PATH=os.path.expanduser("~/bloodkit-pdf/tools/node-v22.12.0-darwin-arm64/bin") + ":" + os.environ["PATH"])
-HERMES = os.path.expanduser("~/bloodkit-pdf/tools/hermes/hermes")
+env = dict(os.environ, PATH=os.path.join(os.environ.get("GATE_TOOLS", os.path.expanduser("~/gate-tools")), "tools/node-v22.12.0-darwin-arm64/bin") + ":" + os.environ["PATH"])
+HERMES = os.path.join(os.environ.get("GATE_TOOLS", os.path.expanduser("~/gate-tools")), "tools/hermes/hermes")
 files = {"small-5p": "large/small-5p.pdf", "medium-100p": "large/medium-100p.pdf", "large-scan": "large/large-scan.pdf"}
 def timed(cmd, timeout=900):
     t0 = time.time()

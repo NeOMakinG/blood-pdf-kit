@@ -17,5 +17,6 @@ class Engine(ctx: Context, path: String) : AutoCloseable {
         val b = Bitmap.createBitmap(width, h, Bitmap.Config.ARGB_8888); b.eraseColor(Color.WHITE)
         p.renderPageBitmap(b, 0, 0, width, h); b
     }
+    fun renderInto(i: Int, b: Bitmap) = doc.openPage(i).use { p -> b.eraseColor(Color.WHITE); p.renderPageBitmap(b, 0, 0, b.width, b.height) }
     override fun close() { doc.close(); pfd.close() }
 }

@@ -111,6 +111,24 @@ class PdfEngineTest {
         eng.close(h)
     }
 
+    @Test fun scrollMemoryCeiling() {
+        // 60 pages, 3 visible at a time, 1080 px wide: allocation churn must stay bounded.
+        val f = File(ctx.cacheDir, "scroll.pdf")
+        val doc = PdfDocument()
+        for (k in 1..60) { val pg = doc.startPage(PdfDocument.PageInfo.Builder(612, 792, k).create()); pg.canvas.drawText("p$k", 50f, 50f, Paint()); doc.finishPage(pg) }
+        f.outputStream().use { doc.writeTo(it) }; doc.close()
+        val h = eng.open(f.path)
+        val out = File(ctx.cacheDir, "s.png").path
+        val m = android.os.Debug.MemoryInfo()
+        var peak = 0
+        for (i in 0 until 60) {
+            for (v in 0 until 3) eng.renderToFile(h, (i + v) % 60, 1080, "jpeg", 70, out)
+            android.os.Debug.getMemoryInfo(m); peak = maxOf(peak, m.totalPss / 1024)
+        }
+        eng.close(h)
+        assertTrue("peak PSS $peak MB exceeded ceiling", peak < 200)
+    }
+
     @Test fun renderLimits() {
         val h = eng.open(makePdf(1))
         assertEquals("E_RENDER", (runCatching { eng.render(h, 0, 1_000_000) }.exceptionOrNull() as PdfException).code)

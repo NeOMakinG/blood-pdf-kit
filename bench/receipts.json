@@ -1,0 +1,517 @@
+{
+ "hardware": "Android emulator (QEMU/KVM, x86_64, API 35 google_apis, SDK ext 13, 3 GB RAM) on a 20-thread Linux x86-64 host; NOT a physical device",
+ "fixture": "scripts/make_bench_fixture.py (60 pages, dense text + vector art, 665 KB), 1080 px wide ARGB_8888 (~6 MB/page)",
+ "engines": {
+  "platform": "android.graphics.pdf.PdfRenderer (what this kit and react-native-pdf-renderer use)",
+  "pdfium": "io.legere:pdfiumandroid 1.0.32 (what react-native-pdf 7.x bundles)"
+ },
+ "timing_run": [
+  {
+   "engine": "platform",
+   "cold_open_ms": 16.955504,
+   "cold_first_page_ms": 13.965574,
+   "warm_open_ms_median": 0.355525,
+   "warm_first_page_ms_median": 5.153699,
+   "page_render_ms_median": 4.495689
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.638411,
+   "cold_first_page_ms": 13.617138,
+   "warm_open_ms_median": 0.335193,
+   "warm_first_page_ms_median": 5.088967,
+   "page_render_ms_median": 4.479374
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.460543,
+   "cold_first_page_ms": 13.203322,
+   "warm_open_ms_median": 0.3625,
+   "warm_first_page_ms_median": 5.273606,
+   "page_render_ms_median": 4.605217
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.176237,
+   "cold_first_page_ms": 13.711004,
+   "warm_open_ms_median": 0.373584,
+   "warm_first_page_ms_median": 5.115405,
+   "page_render_ms_median": 4.471885
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.558152,
+   "cold_first_page_ms": 13.471531,
+   "warm_open_ms_median": 0.327948,
+   "warm_first_page_ms_median": 5.137395,
+   "page_render_ms_median": 4.468319
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.096073,
+   "cold_first_page_ms": 13.33028,
+   "warm_open_ms_median": 0.357409,
+   "warm_first_page_ms_median": 5.141389,
+   "page_render_ms_median": 4.480706
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.739554,
+   "cold_first_page_ms": 13.684149,
+   "warm_open_ms_median": 0.399908,
+   "warm_first_page_ms_median": 5.398686,
+   "page_render_ms_median": 4.592419
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.676315,
+   "cold_first_page_ms": 13.136106,
+   "warm_open_ms_median": 0.352465,
+   "warm_first_page_ms_median": 5.12011,
+   "page_render_ms_median": 4.474683
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.614243,
+   "cold_first_page_ms": 13.295666,
+   "warm_open_ms_median": 0.361371,
+   "warm_first_page_ms_median": 5.15498,
+   "page_render_ms_median": 4.489278
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 16.986907,
+   "cold_first_page_ms": 13.375163,
+   "warm_open_ms_median": 0.335694,
+   "warm_first_page_ms_median": 5.050057,
+   "page_render_ms_median": 4.434469
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 16.874991,
+   "cold_first_page_ms": 12.964684,
+   "warm_open_ms_median": 0.319444,
+   "warm_first_page_ms_median": 5.068079,
+   "page_render_ms_median": 4.43926
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.060333,
+   "cold_first_page_ms": 13.15949,
+   "warm_open_ms_median": 0.357789,
+   "warm_first_page_ms_median": 5.044455,
+   "page_render_ms_median": 4.432909
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.15907,
+   "cold_first_page_ms": 13.521024,
+   "warm_open_ms_median": 0.337982,
+   "warm_first_page_ms_median": 5.09471,
+   "page_render_ms_median": 4.452195
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 16.993508,
+   "cold_first_page_ms": 13.55669,
+   "warm_open_ms_median": 0.362607,
+   "warm_first_page_ms_median": 5.091159,
+   "page_render_ms_median": 4.456878
+  },
+  {
+   "engine": "platform",
+   "cold_open_ms": 17.629427,
+   "cold_first_page_ms": 13.97997,
+   "warm_open_ms_median": 0.327,
+   "warm_first_page_ms_median": 5.098995,
+   "page_render_ms_median": 4.437806
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 16.406034,
+   "cold_first_page_ms": 6.634255,
+   "warm_open_ms_median": 9.862374,
+   "warm_first_page_ms_median": 5.160544,
+   "page_render_ms_median": 4.222171
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 16.246585,
+   "cold_first_page_ms": 7.274753,
+   "warm_open_ms_median": 9.927606,
+   "warm_first_page_ms_median": 5.245979,
+   "page_render_ms_median": 4.268026
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.616357,
+   "cold_first_page_ms": 6.615417,
+   "warm_open_ms_median": 9.676877,
+   "warm_first_page_ms_median": 5.145219,
+   "page_render_ms_median": 4.220413
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.589845,
+   "cold_first_page_ms": 6.670777,
+   "warm_open_ms_median": 9.965119,
+   "warm_first_page_ms_median": 5.141144,
+   "page_render_ms_median": 4.264457
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 17.110212,
+   "cold_first_page_ms": 7.029071,
+   "warm_open_ms_median": 9.871054,
+   "warm_first_page_ms_median": 5.163273,
+   "page_render_ms_median": 4.195738
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.799577,
+   "cold_first_page_ms": 6.683038,
+   "warm_open_ms_median": 9.827,
+   "warm_first_page_ms_median": 5.149396,
+   "page_render_ms_median": 4.214644
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 18.464126,
+   "cold_first_page_ms": 6.719117,
+   "warm_open_ms_median": 9.719723,
+   "warm_first_page_ms_median": 5.121456,
+   "page_render_ms_median": 4.193202
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.880443,
+   "cold_first_page_ms": 6.985725,
+   "warm_open_ms_median": 9.971331,
+   "warm_first_page_ms_median": 5.141596,
+   "page_render_ms_median": 4.216335
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.582393,
+   "cold_first_page_ms": 6.857998,
+   "warm_open_ms_median": 9.715423,
+   "warm_first_page_ms_median": 5.164751,
+   "page_render_ms_median": 4.210263
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.139844,
+   "cold_first_page_ms": 7.70815,
+   "warm_open_ms_median": 9.786376,
+   "warm_first_page_ms_median": 5.227937,
+   "page_render_ms_median": 4.211877
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.662207,
+   "cold_first_page_ms": 6.746633,
+   "warm_open_ms_median": 9.896282,
+   "warm_first_page_ms_median": 5.207899,
+   "page_render_ms_median": 4.207626
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.451984,
+   "cold_first_page_ms": 7.08441,
+   "warm_open_ms_median": 9.895541,
+   "warm_first_page_ms_median": 5.24815,
+   "page_render_ms_median": 4.23877
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.857033,
+   "cold_first_page_ms": 7.221428,
+   "warm_open_ms_median": 9.718542,
+   "warm_first_page_ms_median": 5.265172,
+   "page_render_ms_median": 4.21814
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 16.411812,
+   "cold_first_page_ms": 7.559402,
+   "warm_open_ms_median": 9.830264,
+   "warm_first_page_ms_median": 5.188915,
+   "page_render_ms_median": 4.236352
+  },
+  {
+   "engine": "pdfium",
+   "cold_open_ms": 15.311053,
+   "cold_first_page_ms": 6.907182,
+   "warm_open_ms_median": 9.830845,
+   "warm_first_page_ms_median": 5.227248,
+   "page_render_ms_median": 4.231779
+  }
+ ],
+ "size_arm64_bytes": {
+  "blood_core_stripped": 321064,
+  "blood_core_gzip": 174127,
+  "pdfium_libs_raw_arm64": 5203552,
+  "pdfium_libs_zip_arm64": 2619603
+ },
+ "memory_runs_fresh_process": [
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 48,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 50,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 50,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 50,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 50,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 51,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 51,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 50,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 50,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "platform",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 50,
+   "native_heap_peak_mb": 15
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "alloc_per_page",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 44,
+   "native_heap_peak_mb": 13
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 46,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 46,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 46,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 31,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  },
+  {
+   "engine": "pdfium",
+   "mode": "reuse_bitmap",
+   "pss_base_mb": 32,
+   "pss_peak_mb": 47,
+   "native_heap_peak_mb": 14
+  }
+ ],
+ "memory_note": "Sampled while the page bitmap is live; bitmap.eraseColor in both engines; fresh process per run.",
+ "size_apk_bytes_engine_only_4abi": {
+  "platform_engine_only_empty_app": 18055,
+  "pdfium_engine_4abi": 19152908,
+  "note": "platform figure has no kit code and no Blood core; not a kit figure"
+ },
+ "timing_note": "15 fresh-process runs per engine (am force-stop before each). cold = first Engine in the process (library load + init). warm = 20 repeated opens in the same process. Same fixture, 1080 px, bitmap.eraseColor in both engines. Earlier single-process figures superseded."
+}

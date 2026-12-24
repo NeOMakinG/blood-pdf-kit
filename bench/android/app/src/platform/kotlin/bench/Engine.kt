@@ -15,8 +15,12 @@ class Engine(ctx: Context, path: String) : AutoCloseable {
     val pageCount get() = r.pageCount
     fun render(i: Int, width: Int): Bitmap = r.openPage(i).use { p ->
         val h = Math.round(width.toFloat() * p.height / p.width)
-        val b = Bitmap.createBitmap(width, h, Bitmap.Config.ARGB_8888); Canvas(b).drawColor(Color.WHITE)
+        val b = Bitmap.createBitmap(width, h, Bitmap.Config.ARGB_8888); b.eraseColor(Color.WHITE)
         p.render(b, null, Matrix().apply { setScale(width.toFloat() / p.width, h.toFloat() / p.height) }, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY); b
+    }
+    fun renderInto(i: Int, b: Bitmap) = r.openPage(i).use { p ->
+        b.eraseColor(Color.WHITE)
+        p.render(b, null, Matrix().apply { setScale(b.width.toFloat() / p.width, b.height.toFloat() / p.height) }, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
     }
     override fun close() { r.close(); pfd.close() }
 }
